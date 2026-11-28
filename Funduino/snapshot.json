@@ -1,0 +1,1817 @@
+{
+  "schemaVersion": 1,
+  "project": "Funduino",
+  "source": {
+    "file": "Funduino.qea",
+    "revision": "55379fd3e790",
+    "sha256": "55379fd3e790ab7438c763c325b243ff1540c0912ec067b88d3034c8ed8f8d95",
+    "eaVersion": "Unbestätigt",
+    "sysmlVersion": "Unbestätigt",
+    "analysisSkills": [
+      "ea-model-to-software",
+      "ea-sysml-snapshot",
+      "sysml-analyzer"
+    ]
+  },
+  "elements": [
+    {
+      "id": "repo:src/src.ino",
+      "type": "implementation",
+      "title": "src/src.ino",
+      "description": "Repository-Nachweis: src/src.ino.\n\nDirekte Anforderungsbelege im Sketch:\nledOnMs = 1000 ({175DFE6A-3DAC-49bb-9B32-D899220C8522})\nledOffMs = 500 ({691C0A29-2193-4279-B423-F4E5F45EC2A1})\n\nEA-GUIDs im Quelltext:\n{175DFE6A-3DAC-49bb-9B32-D899220C8522}\n{2319DB7C-A786-489a-9F6E-E0A1B3F5CB43}\n{256B3830-0D50-4849-827C-DC47D154471F}\n{5FB7B635-FFE1-4e30-8D6B-83DAF2CB91A0}\n{691C0A29-2193-4279-B423-F4E5F45EC2A1}\n{6FDC0679-BBF0-4730-B1C2-7F23758E8729}\n{9593559A-2494-43e4-A464-B291AAD3AEFF}\n{B1FE8180-2ABB-4807-9684-FCB9D41D06F4}\n{B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF}\n{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}\n{B5D8D36D-4B43-4e60-B64F-02B2F13235F0}\n{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}\n{C3E757C5-DCD8-4260-B0C8-889261523346}\n{C9EEDB73-1D99-4281-A8C7-6D86B6651180}\n{CA7458F1-DD77-495e-8C12-68D336D47AA2}\n{D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}\n{DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}\n{E2C16B2A-FD85-429a-B0B9-A776F5674F92}\n{F1BEE574-09F7-45d3-94AA-CF4F544B2463}\n{F9EB6645-99E9-4f3c-A228-828402C0CFCD}\n{FB06EB89-7AE8-43a4-928D-C3CD80F6B925}\n{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "id": "{0086ECDC-10A4-46a2-9BF0-1DDEDDF8F9E1}",
+      "type": "port",
+      "title": "D3",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{00D405AE-3C9C-4fbd-9188-22A0B8324A75}",
+      "type": "allocation",
+      "title": "Sensorwerte → Feuchtigkeit_out",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Feuchtigkeit_out {F02B55CA-8F0C-45c0-8F37-C69E4E1700D7} (allocate, {00D405AE-3C9C-4fbd-9188-22A0B8324A75}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{01C33DCB-E3AC-4033-B6CB-0332D8EB5C0A}",
+      "type": "block",
+      "title": "LED Rot",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{06F144D3-04EF-40e9-93E9-589BBE631C96}",
+      "type": "allocation",
+      "title": "Tasten_in → IR_value",
+      "description": "Tasten_in {AEACBF57-83E0-4d0b-8E1F-52A9AF531536} → IR_value {FB74B9DA-4573-4823-8670-B7A9A6BEBF33} (allocate, {06F144D3-04EF-40e9-93E9-589BBE631C96}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{0946154F-1F3A-46ae-8ECF-E31C53C7E6E9}",
+      "type": "allocation",
+      "title": "Zeitdauer Wechsel → LED Blinker",
+      "description": "Zeitdauer Wechsel {691C0A29-2193-4279-B423-F4E5F45EC2A1} → LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (allocate, {0946154F-1F3A-46ae-8ECF-E31C53C7E6E9}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}",
+      "type": "usecase",
+      "title": "LED Blinker",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (Association, {9F64C4C7-2535-4ab6-A9FF-73E53E4398D6})"
+    },
+    {
+      "id": "{0D1F3E34-0C01-43ee-8E2B-1926AF252B95}",
+      "type": "allocation",
+      "title": "Display → Display_SCL",
+      "description": "Display {716DAA64-C15F-4911-8450-65BA0C89BF96} → Display_SCL {E5260DC5-A007-4c3a-9853-C22A776EB082} (allocate, {0D1F3E34-0C01-43ee-8E2B-1926AF252B95}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}",
+      "type": "port",
+      "title": "Display_out",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu Steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{148D1CCF-BB74-4be0-BEA1-827D4AF1644B}",
+      "type": "connection",
+      "title": "A5 ↔ Bewegungssensor_SCL",
+      "description": "A5 {5CD58F95-4FF7-4295-B752-FA32264A0794} ↔ Bewegungssensor_SCL {85BB65C8-2211-450a-B543-5598B09CE38D} (Connector, {148D1CCF-BB74-4be0-BEA1-827D4AF1644B})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{14E9342E-7A47-4ab8-962F-36F82777FCD2}",
+      "type": "port",
+      "title": "A6",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{15773820-2BE9-412a-9C72-B5F0FEE4D952}",
+      "type": "action",
+      "title": "Eine LED wird aktiviert",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{175DFE6A-3DAC-49bb-9B32-D899220C8522}",
+      "type": "requirement",
+      "title": "Zeitdauer An",
+      "description": "Die LEDs sollen 1s an sein.\n\nEA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{18284536-514A-47fc-97D8-082FB262DFDD}",
+      "type": "port",
+      "title": "A4",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{19B90E7D-374B-47ff-BE54-5E0B182138D0}",
+      "type": "connection",
+      "title": "A7 ↔ Helligkeit_value",
+      "description": "A7 {48D517EE-5FB8-4133-889F-CB3002670B32} ↔ Helligkeit_value {F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D} (Connector, {19B90E7D-374B-47ff-BE54-5E0B182138D0})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{1BE8A41C-FDB7-417f-AFBC-95D4A216C139}",
+      "type": "port",
+      "title": "Speaker_in",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Speaker {4810FE1C-7F1F-4425-A2FE-286B0AD5A6CC}."
+    },
+    {
+      "id": "{2013C74C-DBA8-4694-ACA9-32B51A8E2124}",
+      "type": "block",
+      "title": "Feuchtigkeitssensor",
+      "description": "DHT11, 5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{22130DC1-E623-4308-9940-844C109431E7}",
+      "type": "port",
+      "title": "D6",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{23066672-8055-4519-A172-06DA2D2A530F}",
+      "type": "port",
+      "title": "A3",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{2319DB7C-A786-489a-9F6E-E0A1B3F5CB43}",
+      "type": "block",
+      "title": "Folienfernbedienung",
+      "description": "Die Fernbedinung sendet folgende Werte für bestimmte Tasten:\n'Taste':'wert'\nA:0xba45ff00\nup:0xb946ff00\nB:0xb847ff00\nleft:0xbb44ff00\nX:0xbf40ff00\nright:0xbc43ff00\n0:0xf807ff00\ndown:0xea15ff00\nC:0xf609ff00\n1:0xe916ff00\n2:0xe619ff00\n3:0xf20dff00\n4:0xf30cff00\n5:0xe7118ff00\n6:0xa15eff00\n7:0xf708ff00\n8:0xe31cff00\n9:0xa55aff00\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{24A3DD51-425E-4a3f-B9BC-AF599216A64F}",
+      "type": "block",
+      "title": "Ultraschallsensor",
+      "description": "HC-SR04 Abstandssensor\n5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{256B3830-0D50-4849-827C-DC47D154471F}",
+      "type": "allocation",
+      "title": "Ausgabe LEDs → LED_Rot",
+      "description": "Ausgabe LEDs {F9EB6645-99E9-4f3c-A228-828402C0CFCD} → LED_Rot {3A76FF93-C569-4c0d-88FE-E041EADFEDA8} (allocate, {256B3830-0D50-4849-827C-DC47D154471F}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{25D45DFD-496E-4b3e-AFDA-54287B62BB6C}",
+      "type": "port",
+      "title": "Kniopf_value",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Knopf {5FB7B635-FFE1-4e30-8D6B-83DAF2CB91A0}."
+    },
+    {
+      "id": "{275035DD-9C2E-4ea2-98A8-18515669E240}",
+      "type": "block",
+      "title": "Helligkeitssensor",
+      "description": "LDR\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{2E52558D-A1D0-4bd4-BCEE-C631B32B41E5}",
+      "type": "requirement",
+      "title": "Display organisieren",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{2FCCB1CF-C02A-4e5f-B9A2-88974833A41A}",
+      "type": "allocation",
+      "title": "Sensorwerte → Ultraschall_Trig",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Ultraschall_Trig {CF143370-D5FF-4c64-946C-20E9E2017233} (allocate, {2FCCB1CF-C02A-4e5f-B9A2-88974833A41A}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{32F3F63C-17D9-43b9-AEDC-56A7BBA61F01}",
+      "type": "block",
+      "title": "LED-Ring",
+      "description": "WS2812B LEDs. Es handelt sich um 12 LEDs, die in einem Kreis angeordnet sind. Die LEDs sind der Reihe Nach von 0 bis 11 beschriftet. 0 ist die erste LED. \n5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "type": "block",
+      "title": "LED Lauflicht Komponente",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "type": "allocation",
+      "title": "LED Lauflicht → LED Blinker",
+      "description": "LED Lauflicht {D68793F7-4603-464d-8747-AC73BAEF25D2} → LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (allocate, {388B894F-5EB4-4aad-9810-B54C638DF566}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{39276AC5-A9BE-48fb-8BBF-BBE2F3FD2E4B}",
+      "type": "connection",
+      "title": "D4 ↔ LED_Ring_Signal_in",
+      "description": "D4 {F0CFB835-0130-4019-8352-09D9FE5A6DE0} ↔ LED_Ring_Signal_in {7F8C4D1B-A7E5-4427-AA49-F7C4171E7586} (Connector, {39276AC5-A9BE-48fb-8BBF-BBE2F3FD2E4B})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "type": "allocation",
+      "title": "LED Lauflicht → LED Blinker",
+      "description": "LED Lauflicht {D68793F7-4603-464d-8747-AC73BAEF25D2} → LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} (allocate, {392A51EE-A1D3-4d1b-988C-A585DE0E61BE}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{3A76FF93-C569-4c0d-88FE-E041EADFEDA8}",
+      "type": "port",
+      "title": "LED_Rot",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: LED Rot {01C33DCB-E3AC-4033-B6CB-0332D8EB5C0A}."
+    },
+    {
+      "id": "{3B7EA98E-5328-4bcf-B131-D48550C59D23}",
+      "type": "block",
+      "title": "PIR-Infrarot-Bewegungssensor",
+      "description": "Der SR602 (MH-SR602) ist ein kleiner PIR-Infrarot-Bewegungssensor. Er erkennt Bewegungen von Menschen oder Tieren anhand von Veränderungen ihrer Wärmestrahlung. \n5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{3C9A5BCB-1B6F-4fa0-9919-DAE8A3F6EDB8}",
+      "type": "port",
+      "title": "D12",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{3D22D59E-3684-48e0-A418-F0898E9FC4D0}",
+      "type": "port",
+      "title": "Display_SDA",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Display {C3E757C5-DCD8-4260-B0C8-889261523346}."
+    },
+    {
+      "id": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "type": "block",
+      "title": "Sensor Werte lesen und darstellen",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{4554C280-75F8-4993-9662-8146D8359223}",
+      "type": "usecase",
+      "title": "Sensorwerte anzeigen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Association, {11D3651F-9BA0-4501-B494-15DFE7CD8931})\nAuf den nachfolgenden Bildschirmen werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Usage, {99FAF744-030B-47d6-8BDA-EA0A424E63B9}) · «use»"
+    },
+    {
+      "id": "{469EEEB8-C3C4-497c-A99B-7B6BECA46C59}",
+      "type": "block",
+      "title": "Potentiometer",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{471AD452-3489-4acd-8A98-A6CF435B71F8}",
+      "type": "port",
+      "title": "LED_Gelb",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: LED Gelb {774C33C3-64C7-4518-8C3E-A433F8E288E4}."
+    },
+    {
+      "id": "{4810FE1C-7F1F-4425-A2FE-286B0AD5A6CC}",
+      "type": "block",
+      "title": "Speaker",
+      "description": "Piezzo Speaker\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{484C7F09-2D5A-4d88-ABAF-E1233766C88E}",
+      "type": "action",
+      "title": "Es wird eine Pause eingelegt (aus)",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{48D517EE-5FB8-4133-889F-CB3002670B32}",
+      "type": "port",
+      "title": "A7",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{4D04E991-62DE-47c4-B654-7C513669A4FA}",
+      "type": "port",
+      "title": "LED_Gruen",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: LED Grün {B6552083-A634-4142-908D-DD35C46A2609}."
+    },
+    {
+      "id": "{4EBE4A33-9D72-4290-886E-6E5657795AB0}",
+      "type": "port",
+      "title": "D11",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{5039889E-D669-4928-9B28-9738153524CB}",
+      "type": "port",
+      "title": "Bewegungssensor_SDA",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Lagesensor {B1FE8180-2ABB-4807-9684-FCB9D41D06F4}."
+    },
+    {
+      "id": "{509D3C66-45BD-49b0-80F3-B7CA9DC431CB}",
+      "type": "allocation",
+      "title": "Zeitdauer An → LED Blinker",
+      "description": "Zeitdauer An {175DFE6A-3DAC-49bb-9B32-D899220C8522} → LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (allocate, {509D3C66-45BD-49b0-80F3-B7CA9DC431CB}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{52069DB9-A220-4dba-8185-EC86CE267FE8}",
+      "type": "action",
+      "title": "Die Werte von den Sensoren werden gelesen",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{53C5BD76-26F7-4b70-B1D7-9E746137D991}",
+      "type": "port",
+      "title": "D2",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{56F25529-CE14-4f09-BB99-3EE2BB04164F}",
+      "type": "allocation",
+      "title": "Erzeuge ein Menu auf einem Display mit unterseiten → Das Menu bedienen",
+      "description": "Erzeuge ein Menu auf einem Display mit unterseiten {D018B3D8-34E5-47fd-8F8C-2D587AB72854} → Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} (allocate, {56F25529-CE14-4f09-BB99-3EE2BB04164F}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{57EE9399-69D2-4f73-89F4-E4D0433B2F01}",
+      "type": "allocation",
+      "title": "Sensorwerte → Poti_value",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Poti_value {B52263BC-BD20-48ad-AE63-08F8A2E4DC26} (allocate, {57EE9399-69D2-4f73-89F4-E4D0433B2F01}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{5B9FC425-C5F9-4dfb-95CD-3AA99036E5F4}",
+      "type": "connection",
+      "title": "A6 ↔ Poti_value",
+      "description": "A6 {14E9342E-7A47-4ab8-962F-36F82777FCD2} ↔ Poti_value {B52263BC-BD20-48ad-AE63-08F8A2E4DC26} (Connector, {5B9FC425-C5F9-4dfb-95CD-3AA99036E5F4})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{5CD58F95-4FF7-4295-B752-FA32264A0794}",
+      "type": "port",
+      "title": "A5",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{5E605AFC-4AF3-441b-AC5D-60CE2F2ECC52}",
+      "type": "connection",
+      "title": "Feuchtigkeit_out ↔ A3",
+      "description": "Feuchtigkeit_out {F02B55CA-8F0C-45c0-8F37-C69E4E1700D7} ↔ A3 {23066672-8055-4519-A172-06DA2D2A530F} (Connector, {5E605AFC-4AF3-441b-AC5D-60CE2F2ECC52})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{5ECDA33B-CCE5-42ae-923E-A1B91082BD67}",
+      "type": "port",
+      "title": "IR_Sender",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Folienfernbedienung {2319DB7C-A786-489a-9F6E-E0A1B3F5CB43}."
+    },
+    {
+      "id": "{5FB7B635-FFE1-4e30-8D6B-83DAF2CB91A0}",
+      "type": "block",
+      "title": "Knopf",
+      "description": "Taster gegen + mit externem pull-down.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{662C0520-1772-4cbe-B560-CDA41E8443AA}",
+      "type": "allocation",
+      "title": "Zeitdauer An → LED Blinker",
+      "description": "Zeitdauer An {175DFE6A-3DAC-49bb-9B32-D899220C8522} → LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} (allocate, {662C0520-1772-4cbe-B560-CDA41E8443AA}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{691C0A29-2193-4279-B423-F4E5F45EC2A1}",
+      "type": "requirement",
+      "title": "Zeitdauer Wechsel",
+      "description": "Die Zeitdauer zwischen dem Wechsel der LEDs soll 0.5s sein.\n\nEA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{6994CCE9-0BF9-4f26-BCEF-49D4A7EC2982}",
+      "type": "allocation",
+      "title": "Display_out → Display_SDA",
+      "description": "Display_out {1196EDA3-4115-440c-A6A3-ACE94A8795EA} → Display_SDA {3D22D59E-3684-48e0-A418-F0898E9FC4D0} (allocate, {6994CCE9-0BF9-4f26-BCEF-49D4A7EC2982}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "type": "activity",
+      "title": "Menusteuerung",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F}.\n\nModellierte Flüsse:\nleft {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} → Erzeuge einen Startbildschirm und zeige ihn an. {CA7458F1-DD77-495e-8C12-68D336D47AA2} (ControlFlow, {0BD63AAE-D792-47f1-82A7-EF424CBED14F})\nActivityInitial {3306B6CF-6B36-49e6-82FF-663BF1058725} → Soiele auf dem Speaker einen begrüßungsmelodie ab. {F1BEE574-09F7-45d3-94AA-CF4F544B2463} (ControlFlow, {3A8835A7-C000-463c-AC7F-EE9D3CDF36E1})\nright {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} → Auf den nachfolgenden Bildschirmen werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} (ControlFlow, {4B91CED3-549F-466c-ADCC-DC9514140A80})\nErzeuge einen Startbildschirm und zeige ihn an. {CA7458F1-DD77-495e-8C12-68D336D47AA2} → right {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} (ControlFlow, {94AFC938-B295-4ae2-8860-8B35D6DFF660})\nAuf den nachfolgenden Bildschirmen werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → left {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} (ControlFlow, {AA0C3578-516B-49a6-A461-41939194C58D})\nSoiele auf dem Speaker einen begrüßungsmelodie ab. {F1BEE574-09F7-45d3-94AA-CF4F544B2463} → Erzeuge einen Startbildschirm und zeige ihn an. {CA7458F1-DD77-495e-8C12-68D336D47AA2} (ControlFlow, {B000A9F6-4B27-4146-A66A-0BEF752750EB})"
+    },
+    {
+      "id": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "type": "allocation",
+      "title": "LED Blinker → LED Lauflicht Komponente",
+      "description": "LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} → LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81} (allocate, {6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{6FDC0679-BBF0-4730-B1C2-7F23758E8729}",
+      "type": "allocation",
+      "title": "Piepser → Speaker_in",
+      "description": "Piepser {D3D7A5BB-32FA-4905-B064-81FE232B0A94} → Speaker_in {1BE8A41C-FDB7-417f-AFBC-95D4A216C139} (allocate, {6FDC0679-BBF0-4730-B1C2-7F23758E8729}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{71603DB8-B01A-43e9-8CF9-B459E7A14EC0}",
+      "type": "requirement",
+      "title": "Werte eines Sensors ermitteln",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{716DAA64-C15F-4911-8450-65BA0C89BF96}",
+      "type": "port",
+      "title": "Display",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}."
+    },
+    {
+      "id": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "type": "allocation",
+      "title": "Interagieren → Sensor Werte lesen und darstellen",
+      "description": "Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F} → Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE} (allocate, {765D4E14-2B81-4a49-BDBF-16762137862B}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{774C33C3-64C7-4518-8C3E-A433F8E288E4}",
+      "type": "block",
+      "title": "LED Gelb",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{7A70C6BE-664D-443c-91D8-94C139596673}",
+      "type": "requirement",
+      "title": "Benutzerinteraktionen verwalten",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{7BA9D505-06ED-49ff-8F10-D33128436D8A}",
+      "type": "port",
+      "title": "D5",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{7F8C4D1B-A7E5-4427-AA49-F7C4171E7586}",
+      "type": "port",
+      "title": "LED_Ring_Signal_in",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: LED-Ring {32F3F63C-17D9-43b9-AEDC-56A7BBA61F01}."
+    },
+    {
+      "id": "{85BB65C8-2211-450a-B543-5598B09CE38D}",
+      "type": "port",
+      "title": "Bewegungssensor_SCL",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Lagesensor {B1FE8180-2ABB-4807-9684-FCB9D41D06F4}."
+    },
+    {
+      "id": "{8E46A533-18BE-4d4d-9316-7B7F0CB30C5D}",
+      "type": "port",
+      "title": "Servo_in",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Servomotor {CC46F07D-2E14-4826-AA2B-B1C88945ECF1}."
+    },
+    {
+      "id": "{8E73C74B-9E2D-43eb-9CA6-4B09A0340E65}",
+      "type": "port",
+      "title": "D8",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{8E998F4D-B44D-4736-8614-3895AF2330B9}",
+      "type": "port",
+      "title": "Ultraschall_Echo",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Ultraschallsensor {24A3DD51-425E-4a3f-B9BC-AF599216A64F}."
+    },
+    {
+      "id": "{9593559A-2494-43e4-A464-B291AAD3AEFF}",
+      "type": "action",
+      "title": "Werte darstellen",
+      "description": "Die Werte der Sensoren werden übersichtlich auf dem Display dargestellt. Es ist erkennbar, welche Werte zu welchem Sensor gehören. Farben grün, gelb und rot lassen erkennen, ob der Sensorwert sich nicht, leicht oder drastisch verändert. \nAlternativ für monochrome Darstellung, verwende Pfeil nach rechts für gleichbleibend, Pfeil nach oben für steigend, Pfeil nach unten für sinkend. \nFalls Sensorwerte keinen skalierten Wert haben, sondern diskrete werte, wie z.B. Werte eines IR Empfängers entfallen die Pfeile. Zeige stattdessen die Empfangenen Werte hexadezimal dar.\n Jeder Wert auf einem separaten Screen. Überschrift, Sensorwert und Verlaufsdiagramm.\nBei kontinuielrichen Werten so schnell wie die Sensorgeschwindigkeit.\nBei diskreten Werten ohne Verlaufskuve im Diagramm, sondern mit einer Liste der nacheinander gedrückten Werte.\n\nEA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{9A12DE46-8C4D-44a1-B14D-38B759C0DDA2}",
+      "type": "connection",
+      "title": "D2 ↔ IR_value",
+      "description": "D2 {53C5BD76-26F7-4b70-B1D7-9E746137D991} ↔ IR_value {FB74B9DA-4573-4823-8670-B7A9A6BEBF33} (Connector, {9A12DE46-8C4D-44a1-B14D-38B759C0DDA2})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "type": "requirement",
+      "title": "Messen und anzeigen",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "type": "block",
+      "title": "Das Menu Steuern",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "type": "block",
+      "title": "Arduino Nano",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{9EBAD3E2-B547-469e-B3FF-AA98E3E6772F}",
+      "type": "port",
+      "title": "Knopf_LED",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}."
+    },
+    {
+      "id": "{9F25EDF3-C1B1-457d-931A-5D3F28317BDC}",
+      "type": "allocation",
+      "title": "Zeitdauer Wechsel → LED Blinker",
+      "description": "Zeitdauer Wechsel {691C0A29-2193-4279-B423-F4E5F45EC2A1} → LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} (allocate, {9F25EDF3-C1B1-457d-931A-5D3F28317BDC}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{9F7AF751-D442-41dd-A698-84913C974040}",
+      "type": "block",
+      "title": "IR Empfänger",
+      "description": "S1838B Infrarot-Empfänger (IR-Receiver)\n5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{A2329C51-3477-4c73-8C70-6E891662C725}",
+      "type": "allocation",
+      "title": "Sensorwerte → Bewegungssensor_SDA",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Bewegungssensor_SDA {5039889E-D669-4928-9B28-9738153524CB} (allocate, {A2329C51-3477-4c73-8C70-6E891662C725}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{A26714EC-AADA-4c42-80DA-9E2D01CD7478}",
+      "type": "connection",
+      "title": "D6 ↔ Ultraschall_Trig",
+      "description": "D6 {22130DC1-E623-4308-9940-844C109431E7} ↔ Ultraschall_Trig {CF143370-D5FF-4c64-946C-20E9E2017233} (Connector, {A26714EC-AADA-4c42-80DA-9E2D01CD7478})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{A77886A7-406D-459d-83DE-F5A3F88E4617}",
+      "type": "connection",
+      "title": "A5 ↔ Display_SCL",
+      "description": "A5 {5CD58F95-4FF7-4295-B752-FA32264A0794} ↔ Display_SCL {E5260DC5-A007-4c3a-9853-C22A776EB082} (Connector, {A77886A7-406D-459d-83DE-F5A3F88E4617})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{A7E1D4DB-F279-4d4a-87E5-94DEAB17376F}",
+      "type": "action",
+      "title": "Die LED wird wieder ausgeschaltet",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{AB800AB5-56DA-42e7-AFA3-5E5E4641E2DC}",
+      "type": "connection",
+      "title": "IR_Empfänger ↔ IR_Sender",
+      "description": "IR_Empfänger {B440350D-82C3-4356-B3FD-529D2ABA5908} ↔ IR_Sender {5ECDA33B-CCE5-42ae-923E-A1B91082BD67} (Connector, {AB800AB5-56DA-42e7-AFA3-5E5E4641E2DC})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{AB886E7C-74BC-4a42-AD7A-763A26505AD0}",
+      "type": "connection",
+      "title": "D11 ↔ LED_Gelb",
+      "description": "D11 {4EBE4A33-9D72-4290-886E-6E5657795AB0} ↔ LED_Gelb {471AD452-3489-4acd-8A98-A6CF435B71F8} (Connector, {AB886E7C-74BC-4a42-AD7A-763A26505AD0})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}",
+      "type": "port",
+      "title": "Tasten_in",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu Steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{AF913913-D0E0-4368-9D8B-A308EB3EAEDF}",
+      "type": "allocation",
+      "title": "Sensorwerte → Helligkeit_value",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Helligkeit_value {F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D} (allocate, {AF913913-D0E0-4368-9D8B-A308EB3EAEDF}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B1254610-690C-43a5-AF35-8684D3B704B0}",
+      "type": "allocation",
+      "title": "Sensorwerte → PIR_Out",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → PIR_Out {E9C822AF-9F3D-4933-B198-DE16FFBFB7DD} (allocate, {B1254610-690C-43a5-AF35-8684D3B704B0}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B1FE8180-2ABB-4807-9684-FCB9D41D06F4}",
+      "type": "block",
+      "title": "Lagesensor",
+      "description": "MPU6050 Gyroskop und Beschleunigungssensor, Adresse 0x68. 5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF}",
+      "type": "action",
+      "title": "Auf den nachfolgenden Bildschirmen werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt.",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}.\n\nWeitere Modellbezüge:\nAuf den nachfolgenden Bildschirmen werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Usage, {99FAF744-030B-47d6-8BDA-EA0A424E63B9}) · «use»"
+    },
+    {
+      "id": "{B2DDC158-49BB-4334-A090-EBD08B433611}",
+      "type": "connection",
+      "title": "A4 ↔ Display_SDA",
+      "description": "A4 {18284536-514A-47fc-97D8-082FB262DFDD} ↔ Display_SDA {3D22D59E-3684-48e0-A418-F0898E9FC4D0} (Connector, {B2DDC158-49BB-4334-A090-EBD08B433611})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{B36C9561-E183-4320-95FA-076C18725B1C}",
+      "type": "allocation",
+      "title": "Display_out → Display_SCL",
+      "description": "Display_out {1196EDA3-4115-440c-A6A3-ACE94A8795EA} → Display_SCL {E5260DC5-A007-4c3a-9853-C22A776EB082} (allocate, {B36C9561-E183-4320-95FA-076C18725B1C}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "type": "activity",
+      "title": "LED Blinker",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77}.\n\nModellierte Flüsse:\nEine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} → Tast wird nochmal gedrückt {BEFF3E60-7FC4-4a24-B559-F61D11C6A13B} (ControlFlow, {057173A0-6643-4965-8039-C5230AC64F06})\nTast wird nochmal gedrückt {BEFF3E60-7FC4-4a24-B559-F61D11C6A13B} → ActivityFinal {33EE4C6F-2A72-423f-B56D-8AAF0C39D380} (ControlFlow, {0FD49AD5-9B08-4504-8A4B-01358357E54E})\nDie LED wird wieder ausgeschaltet {A7E1D4DB-F279-4d4a-87E5-94DEAB17376F} → Es wird eine Pause eingelegt (aus) {484C7F09-2D5A-4d88-ABAF-E1233766C88E} (ControlFlow, {115B5935-865F-4945-A117-B01ECD3F6719})\nEine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} → Es wird eine Pause eingelegt (an) {BDEB18E4-0AE9-47ea-92C5-580183FD5451} (ControlFlow, {1B4BE85E-A8F1-4af7-9DFD-3A0BF5F2D1B5})\nTaste wird gedrückt {C7DAA977-6240-4f0d-9372-3C4DE736B4FB} → Eine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} (ControlFlow, {3611AFB5-63F1-4dd8-AFD6-EDD2A9A471DC})\nEs wird eine Pause eingelegt (aus) {484C7F09-2D5A-4d88-ABAF-E1233766C88E} → Eine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} (ControlFlow, {4D2F0792-AC59-4465-8B79-B2F342E3A314})\nActivityInitial {9BEF48E5-6A84-4f0b-9B1B-6C2C2900A3F8} → Taste wird gedrückt {C7DAA977-6240-4f0d-9372-3C4DE736B4FB} (ControlFlow, {A1FBA37F-3E3C-4e1c-8D8C-F271676AC340})\nEs wird eine Pause eingelegt (an) {BDEB18E4-0AE9-47ea-92C5-580183FD5451} → Die LED wird wieder ausgeschaltet {A7E1D4DB-F279-4d4a-87E5-94DEAB17376F} (ControlFlow, {E9F53D41-7788-4e8e-92AA-10A148933130})"
+    },
+    {
+      "id": "{B440350D-82C3-4356-B3FD-529D2ABA5908}",
+      "type": "port",
+      "title": "IR_Empfänger",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: IR Empfänger {9F7AF751-D442-41dd-A698-84913C974040}."
+    },
+    {
+      "id": "{B52263BC-BD20-48ad-AE63-08F8A2E4DC26}",
+      "type": "port",
+      "title": "Poti_value",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Potentiometer {469EEEB8-C3C4-497c-A99B-7B6BECA46C59}."
+    },
+    {
+      "id": "{B5437490-AA0E-49ae-BCB1-4077A0EDE57F}",
+      "type": "requirement",
+      "title": "Wenn das Target es erlaubt, verwende abwechselnde bunte Farben",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{B5D8D36D-4B43-4e60-B64F-02B2F13235F0}",
+      "type": "allocation",
+      "title": "Knopf_LED → IR_value",
+      "description": "Knopf_LED {9EBAD3E2-B547-469e-B3FF-AA98E3E6772F} → IR_value {FB74B9DA-4573-4823-8670-B7A9A6BEBF33} (allocate, {B5D8D36D-4B43-4e60-B64F-02B2F13235F0}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B6552083-A634-4142-908D-DD35C46A2609}",
+      "type": "block",
+      "title": "LED Grün",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "type": "activity",
+      "title": "Interagieren",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223}.\n\nModellierte Flüsse:\nDie Werte werden ausgewertet und skaliert {E1DA4403-D4E0-4352-B865-F8EF51ECCB88} → Werte darstellen {9593559A-2494-43e4-A464-B291AAD3AEFF} (ControlFlow, {18A8C836-F4BC-42b7-85D9-E6742C533D48})\nKnopf wird gedrückt {BAA8C31D-1AD9-4a9e-9E46-E7FA2A835113} → ActivityFinal {8DBD3730-C859-4857-A62C-4E1CE3D8F877} (ControlFlow, {4D1ED84C-E173-4271-80A0-9BD6F693EB08})\nDie Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} → Die Werte werden ausgewertet und skaliert {E1DA4403-D4E0-4352-B865-F8EF51ECCB88} (ControlFlow, {564E524E-70FC-4544-B6E2-5D8A2E71000C})\nActivityInitial {28D97BE1-1923-4140-9272-0B95CCFFF86B} → Die Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} (ControlFlow, {590B6F78-1801-4160-B0B8-694FE7EF2F34})\nWerte darstellen {9593559A-2494-43e4-A464-B291AAD3AEFF} → Die Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} (ControlFlow, {A255DBD9-14C7-4811-A8BD-09D88118B5A3})\nWerte darstellen {9593559A-2494-43e4-A464-B291AAD3AEFF} → Knopf wird gedrückt {BAA8C31D-1AD9-4a9e-9E46-E7FA2A835113} (ControlFlow, {D90CA148-B2C9-42bf-8A30-4D235B1CE9C7})"
+    },
+    {
+      "id": "{B84AD822-A4AB-41bd-92A3-0840E6B6CC41}",
+      "type": "port",
+      "title": "D9",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{B8E6A7EC-6BED-4162-A223-E92EE4386CAB}",
+      "type": "connection",
+      "title": "D9 ↔ Kniopf_value",
+      "description": "D9 {B84AD822-A4AB-41bd-92A3-0840E6B6CC41} ↔ Kniopf_value {25D45DFD-496E-4b3e-AFDA-54287B62BB6C} (Connector, {B8E6A7EC-6BED-4162-A223-E92EE4386CAB})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{B8EFF536-4170-4b5e-9BB5-5FC79ACB645A}",
+      "type": "connection",
+      "title": "A4 ↔ Bewegungssensor_SDA",
+      "description": "A4 {18284536-514A-47fc-97D8-082FB262DFDD} ↔ Bewegungssensor_SDA {5039889E-D669-4928-9B28-9738153524CB} (Connector, {B8EFF536-4170-4b5e-9BB5-5FC79ACB645A})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{BD065C3D-88FF-4fdc-BAF7-5B68E75235AD}",
+      "type": "connection",
+      "title": "D8 ↔ PIR_Out",
+      "description": "D8 {8E73C74B-9E2D-43eb-9CA6-4B09A0340E65} ↔ PIR_Out {E9C822AF-9F3D-4933-B198-DE16FFBFB7DD} (Connector, {BD065C3D-88FF-4fdc-BAF7-5B68E75235AD})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{BDEB18E4-0AE9-47ea-92C5-580183FD5451}",
+      "type": "action",
+      "title": "Es wird eine Pause eingelegt (an)",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{C24D00A1-ABBA-4461-9006-E68686842CA0}",
+      "type": "connection",
+      "title": "D12 ↔ LED_Rot",
+      "description": "D12 {3C9A5BCB-1B6F-4fa0-9919-DAE8A3F6EDB8} ↔ LED_Rot {3A76FF93-C569-4c0d-88FE-E041EADFEDA8} (Connector, {C24D00A1-ABBA-4461-9006-E68686842CA0})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{C3E757C5-DCD8-4260-B0C8-889261523346}",
+      "type": "block",
+      "title": "Display",
+      "description": "OLED 128x64 mit SSD1306 Treiber, Adresse 0x3C.\n5V und GND sind am Arduino Controller angeschlossen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}",
+      "type": "requirement",
+      "title": "Werte auf dem Display anzeigen",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{C89E6733-2E8E-467e-93B0-A6E1CEACD535}",
+      "type": "allocation",
+      "title": "Display → Display_SDA",
+      "description": "Display {716DAA64-C15F-4911-8450-65BA0C89BF96} → Display_SDA {3D22D59E-3684-48e0-A418-F0898E9FC4D0} (allocate, {C89E6733-2E8E-467e-93B0-A6E1CEACD535}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{C9A666A5-3FF6-43ad-9E4A-79967B2D7618}",
+      "type": "port",
+      "title": "Knopf_Sensorik",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}."
+    },
+    {
+      "id": "{C9EEDB73-1D99-4281-A8C7-6D86B6651180}",
+      "type": "allocation",
+      "title": "Ausgabe LEDs → LED_Gelb",
+      "description": "Ausgabe LEDs {F9EB6645-99E9-4f3c-A228-828402C0CFCD} → LED_Gelb {471AD452-3489-4acd-8A98-A6CF435B71F8} (allocate, {C9EEDB73-1D99-4281-A8C7-6D86B6651180}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{CA7458F1-DD77-495e-8C12-68D336D47AA2}",
+      "type": "action",
+      "title": "Erzeuge einen Startbildschirm und zeige ihn an.",
+      "description": "Das Projekt heißt FunduinoAI.\n\nEA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}."
+    },
+    {
+      "id": "{CBA18849-28AD-4f09-8EAA-60B186EB6E27}",
+      "type": "port",
+      "title": "D10",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{CC46F07D-2E14-4826-AA2B-B1C88945ECF1}",
+      "type": "block",
+      "title": "Servomotor",
+      "description": "Micro Servo 9g SG90\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{CF143370-D5FF-4c64-946C-20E9E2017233}",
+      "type": "port",
+      "title": "Ultraschall_Trig",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Ultraschallsensor {24A3DD51-425E-4a3f-B9BC-AF599216A64F}."
+    },
+    {
+      "id": "{D018B3D8-34E5-47fd-8F8C-2D587AB72854}",
+      "type": "requirement",
+      "title": "Erzeuge ein Menu auf einem Display mit unterseiten",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{D0206032-4FF3-4177-B6AE-7830E42740F5}",
+      "type": "allocation",
+      "title": "Sensorwerte → Bewegungssensor_SCL",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Bewegungssensor_SCL {85BB65C8-2211-450a-B543-5598B09CE38D} (allocate, {D0206032-4FF3-4177-B6AE-7830E42740F5}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{D2EECFA8-3A78-4883-B57F-182A8884966A}",
+      "type": "allocation",
+      "title": "Benutzerinteraktionen verwalten → Sensorwerte anzeigen",
+      "description": "Benutzerinteraktionen verwalten {7A70C6BE-664D-443c-91D8-94C139596673} → Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (allocate, {D2EECFA8-3A78-4883-B57F-182A8884966A}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{D3232FEB-295F-44c8-8014-52D8FFDD632B}",
+      "type": "port",
+      "title": "D7",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}",
+      "type": "allocation",
+      "title": "Sensorwerte → IR_value",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → IR_value {FB74B9DA-4573-4823-8670-B7A9A6BEBF33} (allocate, {D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}",
+      "type": "port",
+      "title": "Piepser",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu Steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{D4900E5B-DFA4-44fd-BA46-30D2436D12E7}",
+      "type": "allocation",
+      "title": "Wenn das Target es erlaubt, verwende abwechselnde bunte Farben → LED Blinker",
+      "description": "Wenn das Target es erlaubt, verwende abwechselnde bunte Farben {B5437490-AA0E-49ae-BCB1-4077A0EDE57F} → LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (allocate, {D4900E5B-DFA4-44fd-BA46-30D2436D12E7}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{D68793F7-4603-464d-8747-AC73BAEF25D2}",
+      "type": "requirement",
+      "title": "LED Lauflicht",
+      "description": "Die angeschlossenen LEDs sollen nacheinander aufleuchten.\n\nEA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}",
+      "type": "allocation",
+      "title": "Ausgabe LEDs → LED_Gruen",
+      "description": "Ausgabe LEDs {F9EB6645-99E9-4f3c-A228-828402C0CFCD} → LED_Gruen {4D04E991-62DE-47c4-B654-7C513669A4FA} (allocate, {DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{E0D1FF71-1CEC-49d7-83A9-5F87DEAD1280}",
+      "type": "connection",
+      "title": "D5 ↔ Ultraschall_Echo",
+      "description": "D5 {7BA9D505-06ED-49ff-8F10-D33128436D8A} ↔ Ultraschall_Echo {8E998F4D-B44D-4736-8614-3895AF2330B9} (Connector, {E0D1FF71-1CEC-49d7-83A9-5F87DEAD1280})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{E1DA4403-D4E0-4352-B865-F8EF51ECCB88}",
+      "type": "action",
+      "title": "Die Werte werden ausgewertet und skaliert",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{E2C16B2A-FD85-429a-B0B9-A776F5674F92}",
+      "type": "connection",
+      "title": "D7 ↔ Speaker_in",
+      "description": "D7 {D3232FEB-295F-44c8-8014-52D8FFDD632B} ↔ Speaker_in {1BE8A41C-FDB7-417f-AFBC-95D4A216C139} (Connector, {E2C16B2A-FD85-429a-B0B9-A776F5674F92})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{E409E1FF-D61F-46f1-ABF2-58FF12EDC4F9}",
+      "type": "connection",
+      "title": "D3 ↔ Servo_in",
+      "description": "D3 {0086ECDC-10A4-46a2-9BF0-1DDEDDF8F9E1} ↔ Servo_in {8E46A533-18BE-4d4d-9316-7B7F0CB30C5D} (Connector, {E409E1FF-D61F-46f1-ABF2-58FF12EDC4F9})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{E5260DC5-A007-4c3a-9853-C22A776EB082}",
+      "type": "port",
+      "title": "Display_SCL",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Display {C3E757C5-DCD8-4260-B0C8-889261523346}."
+    },
+    {
+      "id": "{E9C822AF-9F3D-4933-B198-DE16FFBFB7DD}",
+      "type": "port",
+      "title": "PIR_Out",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: PIR-Infrarot-Bewegungssensor {3B7EA98E-5328-4bcf-B131-D48550C59D23}."
+    },
+    {
+      "id": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "type": "allocation",
+      "title": "Menusteuerung → Das Menu Steuern",
+      "description": "Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F} → Das Menu Steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3} (allocate, {EB870F48-6828-4f8e-8143-B10EA393317A}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{F02B55CA-8F0C-45c0-8F37-C69E4E1700D7}",
+      "type": "port",
+      "title": "Feuchtigkeit_out",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Feuchtigkeitssensor {2013C74C-DBA8-4694-ACA9-32B51A8E2124}."
+    },
+    {
+      "id": "{F0CFB835-0130-4019-8352-09D9FE5A6DE0}",
+      "type": "port",
+      "title": "D4",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Arduino Nano {9D9C8657-0675-4408-A16B-8AE3992A1F9C}."
+    },
+    {
+      "id": "{F193DD40-2F7E-4ceb-8250-37EAF0FF87A4}",
+      "type": "connection",
+      "title": "D10 ↔ LED_Gruen",
+      "description": "D10 {CBA18849-28AD-4f09-8EAA-60B186EB6E27} ↔ LED_Gruen {4D04E991-62DE-47c4-B654-7C513669A4FA} (Connector, {F193DD40-2F7E-4ceb-8250-37EAF0FF87A4})\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{F1BEE574-09F7-45d3-94AA-CF4F544B2463}",
+      "type": "action",
+      "title": "Soiele auf dem Speaker einen begrüßungsmelodie ab.",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}."
+    },
+    {
+      "id": "{F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D}",
+      "type": "port",
+      "title": "Helligkeit_value",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: Helligkeitssensor {275035DD-9C2E-4ea2-98A8-18515669E240}."
+    },
+    {
+      "id": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}",
+      "type": "port",
+      "title": "Ausgabe LEDs",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}."
+    },
+    {
+      "id": "{FA3BEBC6-7C75-4d1f-AD05-47D211291D87}",
+      "type": "action",
+      "title": "Pause",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{FB06EB89-7AE8-43a4-928D-C3CD80F6B925}",
+      "type": "allocation",
+      "title": "Knopf_Sensorik → Kniopf_value",
+      "description": "Knopf_Sensorik {C9A666A5-3FF6-43ad-9E4A-79967B2D7618} → Kniopf_value {25D45DFD-496E-4b3e-AFDA-54287B62BB6C} (allocate, {FB06EB89-7AE8-43a4-928D-C3CD80F6B925}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}",
+      "type": "port",
+      "title": "IR_value",
+      "description": "EA-Typ: Port. Modellpaket: Physical Architecture.\n\nÜbergeordnet: IR Empfänger {9F7AF751-D442-41dd-A698-84913C974040}."
+    },
+    {
+      "id": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}",
+      "type": "usecase",
+      "title": "Das Menu bedienen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture."
+    },
+    {
+      "id": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}",
+      "type": "port",
+      "title": "Sensorwerte",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}."
+    },
+    {
+      "id": "{FFAD1969-0A27-4ad5-BB52-98014BD1B3E4}",
+      "type": "allocation",
+      "title": "Sensorwerte → Ultraschall_Echo",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Ultraschall_Echo {8E998F4D-B44D-4736-8614-3895AF2330B9} (allocate, {FFAD1969-0A27-4ad5-BB52-98014BD1B3E4}) · «abstraction» \n«allocate»"
+    }
+  ],
+  "links": [
+    {
+      "from": "repo:src/src.ino",
+      "kind": "implement",
+      "to": "{175DFE6A-3DAC-49bb-9B32-D899220C8522}"
+    },
+    {
+      "from": "repo:src/src.ino",
+      "kind": "implement",
+      "to": "{691C0A29-2193-4279-B423-F4E5F45EC2A1}"
+    },
+    {
+      "from": "{00D405AE-3C9C-4fbd-9188-22A0B8324A75}",
+      "kind": "end",
+      "to": "{F02B55CA-8F0C-45c0-8F37-C69E4E1700D7}"
+    },
+    {
+      "from": "{00D405AE-3C9C-4fbd-9188-22A0B8324A75}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{01C33DCB-E3AC-4033-B6CB-0332D8EB5C0A}",
+      "kind": "owns",
+      "to": "{3A76FF93-C569-4c0d-88FE-E041EADFEDA8}"
+    },
+    {
+      "from": "{06F144D3-04EF-40e9-93E9-589BBE631C96}",
+      "kind": "end",
+      "to": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "from": "{06F144D3-04EF-40e9-93E9-589BBE631C96}",
+      "kind": "start",
+      "to": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}"
+    },
+    {
+      "from": "{0946154F-1F3A-46ae-8ECF-E31C53C7E6E9}",
+      "kind": "end",
+      "to": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}"
+    },
+    {
+      "from": "{0946154F-1F3A-46ae-8ECF-E31C53C7E6E9}",
+      "kind": "start",
+      "to": "{691C0A29-2193-4279-B423-F4E5F45EC2A1}"
+    },
+    {
+      "from": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}",
+      "kind": "contains",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{0D1F3E34-0C01-43ee-8E2B-1926AF252B95}",
+      "kind": "end",
+      "to": "{E5260DC5-A007-4c3a-9853-C22A776EB082}"
+    },
+    {
+      "from": "{0D1F3E34-0C01-43ee-8E2B-1926AF252B95}",
+      "kind": "start",
+      "to": "{716DAA64-C15F-4911-8450-65BA0C89BF96}"
+    },
+    {
+      "from": "{148D1CCF-BB74-4be0-BEA1-827D4AF1644B}",
+      "kind": "end",
+      "to": "{85BB65C8-2211-450a-B543-5598B09CE38D}"
+    },
+    {
+      "from": "{148D1CCF-BB74-4be0-BEA1-827D4AF1644B}",
+      "kind": "start",
+      "to": "{5CD58F95-4FF7-4295-B752-FA32264A0794}"
+    },
+    {
+      "from": "{19B90E7D-374B-47ff-BE54-5E0B182138D0}",
+      "kind": "end",
+      "to": "{F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D}"
+    },
+    {
+      "from": "{19B90E7D-374B-47ff-BE54-5E0B182138D0}",
+      "kind": "start",
+      "to": "{48D517EE-5FB8-4133-889F-CB3002670B32}"
+    },
+    {
+      "from": "{2013C74C-DBA8-4694-ACA9-32B51A8E2124}",
+      "kind": "owns",
+      "to": "{F02B55CA-8F0C-45c0-8F37-C69E4E1700D7}"
+    },
+    {
+      "from": "{2319DB7C-A786-489a-9F6E-E0A1B3F5CB43}",
+      "kind": "owns",
+      "to": "{5ECDA33B-CCE5-42ae-923E-A1B91082BD67}"
+    },
+    {
+      "from": "{24A3DD51-425E-4a3f-B9BC-AF599216A64F}",
+      "kind": "owns",
+      "to": "{8E998F4D-B44D-4736-8614-3895AF2330B9}"
+    },
+    {
+      "from": "{24A3DD51-425E-4a3f-B9BC-AF599216A64F}",
+      "kind": "owns",
+      "to": "{CF143370-D5FF-4c64-946C-20E9E2017233}"
+    },
+    {
+      "from": "{256B3830-0D50-4849-827C-DC47D154471F}",
+      "kind": "end",
+      "to": "{3A76FF93-C569-4c0d-88FE-E041EADFEDA8}"
+    },
+    {
+      "from": "{256B3830-0D50-4849-827C-DC47D154471F}",
+      "kind": "start",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{275035DD-9C2E-4ea2-98A8-18515669E240}",
+      "kind": "owns",
+      "to": "{F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D}"
+    },
+    {
+      "from": "{2FCCB1CF-C02A-4e5f-B9A2-88974833A41A}",
+      "kind": "end",
+      "to": "{CF143370-D5FF-4c64-946C-20E9E2017233}"
+    },
+    {
+      "from": "{2FCCB1CF-C02A-4e5f-B9A2-88974833A41A}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{32F3F63C-17D9-43b9-AEDC-56A7BBA61F01}",
+      "kind": "owns",
+      "to": "{7F8C4D1B-A7E5-4427-AA49-F7C4171E7586}"
+    },
+    {
+      "from": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "kind": "owns",
+      "to": "{9EBAD3E2-B547-469e-B3FF-AA98E3E6772F}"
+    },
+    {
+      "from": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "kind": "owns",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "kind": "end",
+      "to": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}"
+    },
+    {
+      "from": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "kind": "start",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{39276AC5-A9BE-48fb-8BBF-BBE2F3FD2E4B}",
+      "kind": "end",
+      "to": "{7F8C4D1B-A7E5-4427-AA49-F7C4171E7586}"
+    },
+    {
+      "from": "{39276AC5-A9BE-48fb-8BBF-BBE2F3FD2E4B}",
+      "kind": "start",
+      "to": "{F0CFB835-0130-4019-8352-09D9FE5A6DE0}"
+    },
+    {
+      "from": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "kind": "end",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "kind": "start",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{3B7EA98E-5328-4bcf-B131-D48550C59D23}",
+      "kind": "owns",
+      "to": "{E9C822AF-9F3D-4933-B198-DE16FFBFB7DD}"
+    },
+    {
+      "from": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "kind": "owns",
+      "to": "{716DAA64-C15F-4911-8450-65BA0C89BF96}"
+    },
+    {
+      "from": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "kind": "owns",
+      "to": "{C9A666A5-3FF6-43ad-9E4A-79967B2D7618}"
+    },
+    {
+      "from": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "kind": "owns",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{4554C280-75F8-4993-9662-8146D8359223}",
+      "kind": "contains",
+      "to": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}"
+    },
+    {
+      "from": "{469EEEB8-C3C4-497c-A99B-7B6BECA46C59}",
+      "kind": "owns",
+      "to": "{B52263BC-BD20-48ad-AE63-08F8A2E4DC26}"
+    },
+    {
+      "from": "{4810FE1C-7F1F-4425-A2FE-286B0AD5A6CC}",
+      "kind": "owns",
+      "to": "{1BE8A41C-FDB7-417f-AFBC-95D4A216C139}"
+    },
+    {
+      "from": "{509D3C66-45BD-49b0-80F3-B7CA9DC431CB}",
+      "kind": "end",
+      "to": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}"
+    },
+    {
+      "from": "{509D3C66-45BD-49b0-80F3-B7CA9DC431CB}",
+      "kind": "start",
+      "to": "{175DFE6A-3DAC-49bb-9B32-D899220C8522}"
+    },
+    {
+      "from": "{56F25529-CE14-4f09-BB99-3EE2BB04164F}",
+      "kind": "end",
+      "to": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}"
+    },
+    {
+      "from": "{56F25529-CE14-4f09-BB99-3EE2BB04164F}",
+      "kind": "start",
+      "to": "{D018B3D8-34E5-47fd-8F8C-2D587AB72854}"
+    },
+    {
+      "from": "{57EE9399-69D2-4f73-89F4-E4D0433B2F01}",
+      "kind": "end",
+      "to": "{B52263BC-BD20-48ad-AE63-08F8A2E4DC26}"
+    },
+    {
+      "from": "{57EE9399-69D2-4f73-89F4-E4D0433B2F01}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{5B9FC425-C5F9-4dfb-95CD-3AA99036E5F4}",
+      "kind": "end",
+      "to": "{B52263BC-BD20-48ad-AE63-08F8A2E4DC26}"
+    },
+    {
+      "from": "{5B9FC425-C5F9-4dfb-95CD-3AA99036E5F4}",
+      "kind": "start",
+      "to": "{14E9342E-7A47-4ab8-962F-36F82777FCD2}"
+    },
+    {
+      "from": "{5E605AFC-4AF3-441b-AC5D-60CE2F2ECC52}",
+      "kind": "end",
+      "to": "{23066672-8055-4519-A172-06DA2D2A530F}"
+    },
+    {
+      "from": "{5E605AFC-4AF3-441b-AC5D-60CE2F2ECC52}",
+      "kind": "start",
+      "to": "{F02B55CA-8F0C-45c0-8F37-C69E4E1700D7}"
+    },
+    {
+      "from": "{5FB7B635-FFE1-4e30-8D6B-83DAF2CB91A0}",
+      "kind": "owns",
+      "to": "{25D45DFD-496E-4b3e-AFDA-54287B62BB6C}"
+    },
+    {
+      "from": "{662C0520-1772-4cbe-B560-CDA41E8443AA}",
+      "kind": "end",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{662C0520-1772-4cbe-B560-CDA41E8443AA}",
+      "kind": "start",
+      "to": "{175DFE6A-3DAC-49bb-9B32-D899220C8522}"
+    },
+    {
+      "from": "{6994CCE9-0BF9-4f26-BCEF-49D4A7EC2982}",
+      "kind": "end",
+      "to": "{3D22D59E-3684-48e0-A418-F0898E9FC4D0}"
+    },
+    {
+      "from": "{6994CCE9-0BF9-4f26-BCEF-49D4A7EC2982}",
+      "kind": "start",
+      "to": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "allocate",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{CA7458F1-DD77-495e-8C12-68D336D47AA2}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{F1BEE574-09F7-45d3-94AA-CF4F544B2463}"
+    },
+    {
+      "from": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "kind": "end",
+      "to": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}"
+    },
+    {
+      "from": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "kind": "start",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{6FDC0679-BBF0-4730-B1C2-7F23758E8729}",
+      "kind": "end",
+      "to": "{1BE8A41C-FDB7-417f-AFBC-95D4A216C139}"
+    },
+    {
+      "from": "{6FDC0679-BBF0-4730-B1C2-7F23758E8729}",
+      "kind": "start",
+      "to": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}"
+    },
+    {
+      "from": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "kind": "end",
+      "to": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}"
+    },
+    {
+      "from": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "kind": "start",
+      "to": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}"
+    },
+    {
+      "from": "{774C33C3-64C7-4518-8C3E-A433F8E288E4}",
+      "kind": "owns",
+      "to": "{471AD452-3489-4acd-8A98-A6CF435B71F8}"
+    },
+    {
+      "from": "{9A12DE46-8C4D-44a1-B14D-38B759C0DDA2}",
+      "kind": "end",
+      "to": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "from": "{9A12DE46-8C4D-44a1-B14D-38B759C0DDA2}",
+      "kind": "start",
+      "to": "{53C5BD76-26F7-4b70-B1D7-9E746137D991}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{2E52558D-A1D0-4bd4-BCEE-C631B32B41E5}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{71603DB8-B01A-43e9-8CF9-B459E7A14EC0}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{0086ECDC-10A4-46a2-9BF0-1DDEDDF8F9E1}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{14E9342E-7A47-4ab8-962F-36F82777FCD2}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{18284536-514A-47fc-97D8-082FB262DFDD}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{22130DC1-E623-4308-9940-844C109431E7}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{23066672-8055-4519-A172-06DA2D2A530F}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{3C9A5BCB-1B6F-4fa0-9919-DAE8A3F6EDB8}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{48D517EE-5FB8-4133-889F-CB3002670B32}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{4EBE4A33-9D72-4290-886E-6E5657795AB0}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{53C5BD76-26F7-4b70-B1D7-9E746137D991}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{5CD58F95-4FF7-4295-B752-FA32264A0794}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{7BA9D505-06ED-49ff-8F10-D33128436D8A}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{8E73C74B-9E2D-43eb-9CA6-4B09A0340E65}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{B84AD822-A4AB-41bd-92A3-0840E6B6CC41}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{CBA18849-28AD-4f09-8EAA-60B186EB6E27}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{D3232FEB-295F-44c8-8014-52D8FFDD632B}"
+    },
+    {
+      "from": "{9D9C8657-0675-4408-A16B-8AE3992A1F9C}",
+      "kind": "owns",
+      "to": "{F0CFB835-0130-4019-8352-09D9FE5A6DE0}"
+    },
+    {
+      "from": "{9F25EDF3-C1B1-457d-931A-5D3F28317BDC}",
+      "kind": "end",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{9F25EDF3-C1B1-457d-931A-5D3F28317BDC}",
+      "kind": "start",
+      "to": "{691C0A29-2193-4279-B423-F4E5F45EC2A1}"
+    },
+    {
+      "from": "{9F7AF751-D442-41dd-A698-84913C974040}",
+      "kind": "owns",
+      "to": "{B440350D-82C3-4356-B3FD-529D2ABA5908}"
+    },
+    {
+      "from": "{9F7AF751-D442-41dd-A698-84913C974040}",
+      "kind": "owns",
+      "to": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "from": "{A2329C51-3477-4c73-8C70-6E891662C725}",
+      "kind": "end",
+      "to": "{5039889E-D669-4928-9B28-9738153524CB}"
+    },
+    {
+      "from": "{A2329C51-3477-4c73-8C70-6E891662C725}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{A26714EC-AADA-4c42-80DA-9E2D01CD7478}",
+      "kind": "end",
+      "to": "{CF143370-D5FF-4c64-946C-20E9E2017233}"
+    },
+    {
+      "from": "{A26714EC-AADA-4c42-80DA-9E2D01CD7478}",
+      "kind": "start",
+      "to": "{22130DC1-E623-4308-9940-844C109431E7}"
+    },
+    {
+      "from": "{A77886A7-406D-459d-83DE-F5A3F88E4617}",
+      "kind": "end",
+      "to": "{E5260DC5-A007-4c3a-9853-C22A776EB082}"
+    },
+    {
+      "from": "{A77886A7-406D-459d-83DE-F5A3F88E4617}",
+      "kind": "start",
+      "to": "{5CD58F95-4FF7-4295-B752-FA32264A0794}"
+    },
+    {
+      "from": "{AB800AB5-56DA-42e7-AFA3-5E5E4641E2DC}",
+      "kind": "end",
+      "to": "{5ECDA33B-CCE5-42ae-923E-A1B91082BD67}"
+    },
+    {
+      "from": "{AB800AB5-56DA-42e7-AFA3-5E5E4641E2DC}",
+      "kind": "start",
+      "to": "{B440350D-82C3-4356-B3FD-529D2ABA5908}"
+    },
+    {
+      "from": "{AB886E7C-74BC-4a42-AD7A-763A26505AD0}",
+      "kind": "end",
+      "to": "{471AD452-3489-4acd-8A98-A6CF435B71F8}"
+    },
+    {
+      "from": "{AB886E7C-74BC-4a42-AD7A-763A26505AD0}",
+      "kind": "start",
+      "to": "{4EBE4A33-9D72-4290-886E-6E5657795AB0}"
+    },
+    {
+      "from": "{AF913913-D0E0-4368-9D8B-A308EB3EAEDF}",
+      "kind": "end",
+      "to": "{F5D854F3-5EC4-4a74-AEDD-F8DB803F5E0D}"
+    },
+    {
+      "from": "{AF913913-D0E0-4368-9D8B-A308EB3EAEDF}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{B1254610-690C-43a5-AF35-8684D3B704B0}",
+      "kind": "end",
+      "to": "{E9C822AF-9F3D-4933-B198-DE16FFBFB7DD}"
+    },
+    {
+      "from": "{B1254610-690C-43a5-AF35-8684D3B704B0}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{B1FE8180-2ABB-4807-9684-FCB9D41D06F4}",
+      "kind": "owns",
+      "to": "{5039889E-D669-4928-9B28-9738153524CB}"
+    },
+    {
+      "from": "{B1FE8180-2ABB-4807-9684-FCB9D41D06F4}",
+      "kind": "owns",
+      "to": "{85BB65C8-2211-450a-B543-5598B09CE38D}"
+    },
+    {
+      "from": "{B2DDC158-49BB-4334-A090-EBD08B433611}",
+      "kind": "end",
+      "to": "{3D22D59E-3684-48e0-A418-F0898E9FC4D0}"
+    },
+    {
+      "from": "{B2DDC158-49BB-4334-A090-EBD08B433611}",
+      "kind": "start",
+      "to": "{18284536-514A-47fc-97D8-082FB262DFDD}"
+    },
+    {
+      "from": "{B36C9561-E183-4320-95FA-076C18725B1C}",
+      "kind": "end",
+      "to": "{E5260DC5-A007-4c3a-9853-C22A776EB082}"
+    },
+    {
+      "from": "{B36C9561-E183-4320-95FA-076C18725B1C}",
+      "kind": "start",
+      "to": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "allocate",
+      "to": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{15773820-2BE9-412a-9C72-B5F0FEE4D952}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{484C7F09-2D5A-4d88-ABAF-E1233766C88E}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{A7E1D4DB-F279-4d4a-87E5-94DEAB17376F}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{BDEB18E4-0AE9-47ea-92C5-580183FD5451}"
+    },
+    {
+      "from": "{B5D8D36D-4B43-4e60-B64F-02B2F13235F0}",
+      "kind": "end",
+      "to": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "from": "{B5D8D36D-4B43-4e60-B64F-02B2F13235F0}",
+      "kind": "start",
+      "to": "{9EBAD3E2-B547-469e-B3FF-AA98E3E6772F}"
+    },
+    {
+      "from": "{B6552083-A634-4142-908D-DD35C46A2609}",
+      "kind": "owns",
+      "to": "{4D04E991-62DE-47c4-B654-7C513669A4FA}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "allocate",
+      "to": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{52069DB9-A220-4dba-8185-EC86CE267FE8}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{9593559A-2494-43e4-A464-B291AAD3AEFF}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{E1DA4403-D4E0-4352-B865-F8EF51ECCB88}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{FA3BEBC6-7C75-4d1f-AD05-47D211291D87}"
+    },
+    {
+      "from": "{B8E6A7EC-6BED-4162-A223-E92EE4386CAB}",
+      "kind": "end",
+      "to": "{25D45DFD-496E-4b3e-AFDA-54287B62BB6C}"
+    },
+    {
+      "from": "{B8E6A7EC-6BED-4162-A223-E92EE4386CAB}",
+      "kind": "start",
+      "to": "{B84AD822-A4AB-41bd-92A3-0840E6B6CC41}"
+    },
+    {
+      "from": "{B8EFF536-4170-4b5e-9BB5-5FC79ACB645A}",
+      "kind": "end",
+      "to": "{5039889E-D669-4928-9B28-9738153524CB}"
+    },
+    {
+      "from": "{B8EFF536-4170-4b5e-9BB5-5FC79ACB645A}",
+      "kind": "start",
+      "to": "{18284536-514A-47fc-97D8-082FB262DFDD}"
+    },
+    {
+      "from": "{BD065C3D-88FF-4fdc-BAF7-5B68E75235AD}",
+      "kind": "end",
+      "to": "{E9C822AF-9F3D-4933-B198-DE16FFBFB7DD}"
+    },
+    {
+      "from": "{BD065C3D-88FF-4fdc-BAF7-5B68E75235AD}",
+      "kind": "start",
+      "to": "{8E73C74B-9E2D-43eb-9CA6-4B09A0340E65}"
+    },
+    {
+      "from": "{C24D00A1-ABBA-4461-9006-E68686842CA0}",
+      "kind": "end",
+      "to": "{3A76FF93-C569-4c0d-88FE-E041EADFEDA8}"
+    },
+    {
+      "from": "{C24D00A1-ABBA-4461-9006-E68686842CA0}",
+      "kind": "start",
+      "to": "{3C9A5BCB-1B6F-4fa0-9919-DAE8A3F6EDB8}"
+    },
+    {
+      "from": "{C3E757C5-DCD8-4260-B0C8-889261523346}",
+      "kind": "owns",
+      "to": "{3D22D59E-3684-48e0-A418-F0898E9FC4D0}"
+    },
+    {
+      "from": "{C3E757C5-DCD8-4260-B0C8-889261523346}",
+      "kind": "owns",
+      "to": "{E5260DC5-A007-4c3a-9853-C22A776EB082}"
+    },
+    {
+      "from": "{C89E6733-2E8E-467e-93B0-A6E1CEACD535}",
+      "kind": "end",
+      "to": "{3D22D59E-3684-48e0-A418-F0898E9FC4D0}"
+    },
+    {
+      "from": "{C89E6733-2E8E-467e-93B0-A6E1CEACD535}",
+      "kind": "start",
+      "to": "{716DAA64-C15F-4911-8450-65BA0C89BF96}"
+    },
+    {
+      "from": "{C9EEDB73-1D99-4281-A8C7-6D86B6651180}",
+      "kind": "end",
+      "to": "{471AD452-3489-4acd-8A98-A6CF435B71F8}"
+    },
+    {
+      "from": "{C9EEDB73-1D99-4281-A8C7-6D86B6651180}",
+      "kind": "start",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{CC46F07D-2E14-4826-AA2B-B1C88945ECF1}",
+      "kind": "owns",
+      "to": "{8E46A533-18BE-4d4d-9316-7B7F0CB30C5D}"
+    },
+    {
+      "from": "{D018B3D8-34E5-47fd-8F8C-2D587AB72854}",
+      "kind": "contains",
+      "to": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}"
+    },
+    {
+      "from": "{D018B3D8-34E5-47fd-8F8C-2D587AB72854}",
+      "kind": "contains",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{D0206032-4FF3-4177-B6AE-7830E42740F5}",
+      "kind": "end",
+      "to": "{85BB65C8-2211-450a-B543-5598B09CE38D}"
+    },
+    {
+      "from": "{D0206032-4FF3-4177-B6AE-7830E42740F5}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{D2EECFA8-3A78-4883-B57F-182A8884966A}",
+      "kind": "end",
+      "to": "{4554C280-75F8-4993-9662-8146D8359223}"
+    },
+    {
+      "from": "{D2EECFA8-3A78-4883-B57F-182A8884966A}",
+      "kind": "start",
+      "to": "{7A70C6BE-664D-443c-91D8-94C139596673}"
+    },
+    {
+      "from": "{D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}",
+      "kind": "end",
+      "to": "{FB74B9DA-4573-4823-8670-B7A9A6BEBF33}"
+    },
+    {
+      "from": "{D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{D4900E5B-DFA4-44fd-BA46-30D2436D12E7}",
+      "kind": "end",
+      "to": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}"
+    },
+    {
+      "from": "{D4900E5B-DFA4-44fd-BA46-30D2436D12E7}",
+      "kind": "start",
+      "to": "{B5437490-AA0E-49ae-BCB1-4077A0EDE57F}"
+    },
+    {
+      "from": "{D68793F7-4603-464d-8747-AC73BAEF25D2}",
+      "kind": "contains",
+      "to": "{175DFE6A-3DAC-49bb-9B32-D899220C8522}"
+    },
+    {
+      "from": "{D68793F7-4603-464d-8747-AC73BAEF25D2}",
+      "kind": "contains",
+      "to": "{691C0A29-2193-4279-B423-F4E5F45EC2A1}"
+    },
+    {
+      "from": "{D68793F7-4603-464d-8747-AC73BAEF25D2}",
+      "kind": "contains",
+      "to": "{B5437490-AA0E-49ae-BCB1-4077A0EDE57F}"
+    },
+    {
+      "from": "{DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}",
+      "kind": "end",
+      "to": "{4D04E991-62DE-47c4-B654-7C513669A4FA}"
+    },
+    {
+      "from": "{DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}",
+      "kind": "start",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{E0D1FF71-1CEC-49d7-83A9-5F87DEAD1280}",
+      "kind": "end",
+      "to": "{8E998F4D-B44D-4736-8614-3895AF2330B9}"
+    },
+    {
+      "from": "{E0D1FF71-1CEC-49d7-83A9-5F87DEAD1280}",
+      "kind": "start",
+      "to": "{7BA9D505-06ED-49ff-8F10-D33128436D8A}"
+    },
+    {
+      "from": "{E2C16B2A-FD85-429a-B0B9-A776F5674F92}",
+      "kind": "end",
+      "to": "{1BE8A41C-FDB7-417f-AFBC-95D4A216C139}"
+    },
+    {
+      "from": "{E2C16B2A-FD85-429a-B0B9-A776F5674F92}",
+      "kind": "start",
+      "to": "{D3232FEB-295F-44c8-8014-52D8FFDD632B}"
+    },
+    {
+      "from": "{E409E1FF-D61F-46f1-ABF2-58FF12EDC4F9}",
+      "kind": "end",
+      "to": "{8E46A533-18BE-4d4d-9316-7B7F0CB30C5D}"
+    },
+    {
+      "from": "{E409E1FF-D61F-46f1-ABF2-58FF12EDC4F9}",
+      "kind": "start",
+      "to": "{0086ECDC-10A4-46a2-9BF0-1DDEDDF8F9E1}"
+    },
+    {
+      "from": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "kind": "end",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "kind": "start",
+      "to": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}"
+    },
+    {
+      "from": "{F193DD40-2F7E-4ceb-8250-37EAF0FF87A4}",
+      "kind": "end",
+      "to": "{4D04E991-62DE-47c4-B654-7C513669A4FA}"
+    },
+    {
+      "from": "{F193DD40-2F7E-4ceb-8250-37EAF0FF87A4}",
+      "kind": "start",
+      "to": "{CBA18849-28AD-4f09-8EAA-60B186EB6E27}"
+    },
+    {
+      "from": "{FB06EB89-7AE8-43a4-928D-C3CD80F6B925}",
+      "kind": "end",
+      "to": "{25D45DFD-496E-4b3e-AFDA-54287B62BB6C}"
+    },
+    {
+      "from": "{FB06EB89-7AE8-43a4-928D-C3CD80F6B925}",
+      "kind": "start",
+      "to": "{C9A666A5-3FF6-43ad-9E4A-79967B2D7618}"
+    },
+    {
+      "from": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}",
+      "kind": "contains",
+      "to": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}"
+    },
+    {
+      "from": "{FFAD1969-0A27-4ad5-BB52-98014BD1B3E4}",
+      "kind": "end",
+      "to": "{8E998F4D-B44D-4736-8614-3895AF2330B9}"
+    },
+    {
+      "from": "{FFAD1969-0A27-4ad5-BB52-98014BD1B3E4}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    }
+  ],
+  "notes": [
+    {
+      "id": "allocation-types:port:port",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert port → port. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{00D405AE-3C9C-4fbd-9188-22A0B8324A75}",
+        "{06F144D3-04EF-40e9-93E9-589BBE631C96}",
+        "{0D1F3E34-0C01-43ee-8E2B-1926AF252B95}",
+        "{256B3830-0D50-4849-827C-DC47D154471F}",
+        "{2FCCB1CF-C02A-4e5f-B9A2-88974833A41A}",
+        "{57EE9399-69D2-4f73-89F4-E4D0433B2F01}",
+        "{6994CCE9-0BF9-4f26-BCEF-49D4A7EC2982}",
+        "{6FDC0679-BBF0-4730-B1C2-7F23758E8729}",
+        "{A2329C51-3477-4c73-8C70-6E891662C725}",
+        "{AF913913-D0E0-4368-9D8B-A308EB3EAEDF}",
+        "{B1254610-690C-43a5-AF35-8684D3B704B0}",
+        "{B36C9561-E183-4320-95FA-076C18725B1C}",
+        "{B5D8D36D-4B43-4e60-B64F-02B2F13235F0}",
+        "{C89E6733-2E8E-467e-93B0-A6E1CEACD535}",
+        "{C9EEDB73-1D99-4281-A8C7-6D86B6651180}",
+        "{D0206032-4FF3-4177-B6AE-7830E42740F5}",
+        "{D3AE155B-0F3D-4a49-9FA5-29DEDE9EC622}",
+        "{DDAD8E84-498E-4ce9-A5EE-7DD746C77C03}",
+        "{FB06EB89-7AE8-43a4-928D-C3CD80F6B925}",
+        "{FFAD1969-0A27-4ad5-BB52-98014BD1B3E4}"
+      ]
+    },
+    {
+      "id": "allocation-types:requirement:activity",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert requirement → activity. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+        "{662C0520-1772-4cbe-B560-CDA41E8443AA}",
+        "{9F25EDF3-C1B1-457d-931A-5D3F28317BDC}"
+      ]
+    },
+    {
+      "id": "allocation-types:requirement:usecase",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert requirement → usecase. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{0946154F-1F3A-46ae-8ECF-E31C53C7E6E9}",
+        "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+        "{509D3C66-45BD-49b0-80F3-B7CA9DC431CB}",
+        "{56F25529-CE14-4f09-BB99-3EE2BB04164F}",
+        "{D2EECFA8-3A78-4883-B57F-182A8884966A}",
+        "{D4900E5B-DFA4-44fd-BA46-30D2436D12E7}"
+      ]
+    },
+    {
+      "id": "connector:{5B1A6C2F-3656-450f-AC2A-971A5999AE66}",
+      "title": "Allokation mit nicht darstellbarem Endpunkt",
+      "description": "Developer {98BB3D93-585B-4480-A085-BCDF1D56EAF2} → Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} (allocate, {5B1A6C2F-3656-450f-AC2A-971A5999AE66}) · «abstraction» \n«allocate»",
+      "ids": [
+        "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}"
+      ]
+    },
+    {
+      "id": "ea-note:{B253982D-F55E-444c-AA05-2BD82FA3FDCF}",
+      "title": "Hinweis aus dem EA-Modell",
+      "description": "Bei jedem Klick soll ein Geräusch wiedergegeben werden (EA {B253982D-F55E-444c-AA05-2BD82FA3FDCF})",
+      "ids": [
+        "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}"
+      ]
+    },
+    {
+      "id": "model:test-evidence",
+      "title": "Testnachweise",
+      "description": "Die EA-Quelldatei enthält keine gespeicherten Elementtests.",
+      "ids": []
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Factory Snapshot",
+  "type": "object",
+  "required": ["schemaVersion", "project", "source", "elements", "links"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "project": {"type": "string", "maxLength": 140},
+    "source": {
+      "type": "object",
+      "required": ["file", "revision", "sha256", "eaVersion", "sysmlVersion"],
+      "properties": {
+        "file": {"type": "string"},
+        "revision": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+        "eaVersion": {"type": "string"},
+        "sysmlVersion": {"type": "string"},
+        "analysisSkills": {
+          "type": "array",
+          "maxItems": 30,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1, "maxLength": 120}
+        }
+      }
+    },
+    "elements": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4000,
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "description"],
+        "properties": {
+          "id": {"type": "string"},
+          "type": {
+            "enum": ["requirement", "usecase", "activity", "action", "block", "port", "connection", "allocation", "implementation", "test"]
+          },
+          "title": {"type": "string"},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "maxItems": 20000,
+      "items": {
+        "type": "object",
+        "required": ["from", "kind", "to"],
+        "properties": {
+          "from": {"type": "string"},
+          "kind": {
+            "enum": ["refine", "satisfy", "verify", "implement", "contains", "allocate", "connects", "owns", "start", "end"]
+          },
+          "to": {"type": "string"}
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "description", "ids"],
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "description": {"type": "string"},
+          "ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

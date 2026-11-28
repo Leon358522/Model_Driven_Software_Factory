@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "project": "ER-Diagramms Tooling",
+  "source": {
+    "file": "THRO_Students_and_Lecturers.qea",
+    "revision": "53eed2a408ad",
+    "sha256": "53eed2a408adb03e770351819263d91fafb9d3b8a6fc2d86b0a25a85afdc12bf",
+    "eaVersion": "Unbestätigt",
+    "sysmlVersion": "Unbestätigt",
+    "analysisSkills": [
+      "ea-erd-to-ddl",
+      "ea-functional-dependency-review",
+      "ea-sysml-snapshot"
+    ]
+  },
+  "elements": [
+    {
+      "id": "repo:THRO_Students_and_Lectures.sql",
+      "type": "implementation",
+      "title": "THRO_Students_and_Lectures.sql",
+      "description": "Repository-Nachweis: specs/THRO_Students_and_Lecturers.qea, Logical diagram (ID 1). EA-Diagramm {136525CE-2F41-4cf0-9F44-1BF253C4B488}. SQL-Tabellen: Student, Lecturer, Lecture, Visits_lecture."
+    },
+    {
+      "id": "repo:Trains.sql",
+      "type": "implementation",
+      "title": "Trains.sql",
+      "description": "Repository-Nachweis: specs/THRO_Students_and_Lecturers.qea, Trains diagram (ID 2). EA-Diagramm {54726C57-1295-4407-B71E-315A5FAF481F}. SQL-Tabellen: Train, Carriage, Seat, Feature, Carriage_has_Feature."
+    }
+  ],
+  "links": [],
+  "notes": [
+    {
+      "id": "erd:duplicate:{136525CE-2F41-4cf0-9F44-1BF253C4B488}",
+      "title": "Doppelte funktionale Abhängigkeit",
+      "description": "MatNr → Tel ist zweimal deklariert (EA-Connector-IDs 40 und 41).",
+      "ids": [
+        "repo:THRO_Students_and_Lectures.sql"
+      ]
+    },
+    {
+      "id": "erd:{136525CE-2F41-4cf0-9F44-1BF253C4B488}",
+      "title": "Chen-ER-Diagramm Logical",
+      "description": "EA-Diagramm {136525CE-2F41-4cf0-9F44-1BF253C4B488}, Paket THRO_Students_and_Lectures. Das Factory-Schema bietet hierfür keine eigenen Element- und Beziehungstypen.\n\nElemente:\nERD_Attribute Name {07E574D7-AE50-4ba5-AE64-E9EF0A499447} (attributeType=primaryKey, commonDataType=na)\nERD_naryAssociation visits {0F251454-FB31-4dab-9D26-176806D385B4} (isRecursive=false)\nERD_Attribute Office {0F46FAB9-D87D-4ee6-BBCA-ADDA9C971B49} (attributeType=normal, commonDataType=text)\nERD_Attribute Name {182F6DEF-69C1-4a21-BB6C-E7D1C13AD11C} (attributeType=normal, commonDataType=text)\nERD_Attribute Semester {1EE5AD26-1E52-4d52-B1AD-492FC8C7F31A} (attributeType=primaryKey, commonDataType=na)\nERD_Attribute MatNr {23DF553F-1FE1-4a17-BDD0-1D94CC0920FC} (attributeType=primaryKey, commonDataType=integer)\nERD_Entity Student {2BD1BCDD-2794-407a-A667-E715C2BCBD7A} (isWeakEntity=false)\nERD_Attribute Login_name {56E110E8-A015-4cc4-9EE8-755DA7A01F26} (attributeType=primaryKey, commonDataType=text)\nERD_naryAssociation provides {94EEA22E-90DE-41f8-9B0B-D8210928AB28} (isRecursive=false)\nERD_Entity Lecturer {9A1FA530-0882-45c2-B1A5-617702E8E95E} (isWeakEntity=false)\nERD_Entity Lecture {A7186CE4-4959-4c54-9936-40142C0F3F93} (isWeakEntity=false)\nERD_Attribute Name {ACD519B9-AE5E-4939-BD97-B1E5800C078B} (attributeType=normal, commonDataType=text)\nERD_Attribute Grade {C391110B-69EB-42c5-B7A6-30845B5F13A7} (attributeType=normal, commonDataType=decimal)\nERD_Attribute Tel {DBA84E3F-86A8-4b34-A5EE-260F85EB968F} (attributeType=normal, commonDataType=text)\nERD_Attribute Room {F1982FC4-C008-480f-98DE-D1512ACC4ABA} (attributeType=normal, commonDataType=text)\n\nBeziehungen:\nStudent ↔ visits (ERD_Connector · 0..*) {012C08E2-184F-4701-A411-E32CCC623F4B}\nvisits ↔ Grade (ERD_Connector) {0E65D8ED-A9CB-4eae-9ABB-39B095DDD29F}\nLecturer ↔ Name (ERD_Connector) {1A328E8B-2260-42af-BA80-C9B8406C9AF8}\nLecturer ↔ Login_name (ERD_Connector) {2B035264-458C-4118-9BA6-E44EF74F4021}\nStudent ↔ MatNr (ERD_Connector) {2C10E680-65D5-4830-A786-43CFC84D5F3C}\nLecture ↔ Name (ERD_Connector) {8D435567-4468-4656-9A19-199846AA6B10}\nStudent ↔ Name (ERD_Connector) {8F49720F-16A3-471e-961D-3D92A26694A5}\nLecture ↔ visits (ERD_Connector · 0..*) {96E67867-C2FD-4df5-94CF-44929F1F09E9}\nStudent ↔ Tel (ERD_Connector) {9BA74720-E71E-4f69-BDC4-9E307648C606}\nLecture ↔ Semester (ERD_Connector) {AE895D59-BBA4-41c2-9F6F-4D1C22BCA182}\nLecture ↔ Room (ERD_Connector) {C4A65C55-6E98-47da-8DB9-82FE893F780A}\nLecture ↔ provides (ERD_Connector · 0..1) {C7967936-BB59-49a2-97F7-9B778F5834E5}\nLecturer ↔ provides (ERD_Connector · 0..*) {E623B5D0-AC6D-4a64-8D3B-410259A61644}\nLecturer ↔ Office (ERD_Connector) {F4C54CA9-40D5-4585-BF57-23413A2F4B19}\n\nFunktionale Abhängigkeiten:\nMatNr {23DF553F-1FE1-4a17-BDD0-1D94CC0920FC} → Tel {DBA84E3F-86A8-4b34-A5EE-260F85EB968F} (EA-Connector 40)\nMatNr {23DF553F-1FE1-4a17-BDD0-1D94CC0920FC} → Tel {DBA84E3F-86A8-4b34-A5EE-260F85EB968F} (EA-Connector 41)\nMatNr {23DF553F-1FE1-4a17-BDD0-1D94CC0920FC} → Name {182F6DEF-69C1-4a21-BB6C-E7D1C13AD11C} (EA-Connector 42)\nLogin_name {56E110E8-A015-4cc4-9EE8-755DA7A01F26} → Office {0F46FAB9-D87D-4ee6-BBCA-ADDA9C971B49} (EA-Connector 43)\nLogin_name {56E110E8-A015-4cc4-9EE8-755DA7A01F26} → Name {ACD519B9-AE5E-4939-BD97-B1E5800C078B} (EA-Connector 44)\n{\"connectors\": [45, 46, 47], \"dependent\": {\"guid\": \"{F1982FC4-C008-480f-98DE-D1512ACC4ABA}\", \"id\": 18, \"name\": \"Room\"}, \"determinants\": [{\"guid\": \"{07E574D7-AE50-4ba5-AE64-E9EF0A499447}\", \"id\": 13, \"name\": \"Name\"}, {\"guid\": \"{1EE5AD26-1E52-4d52-B1AD-492FC8C7F31A}\", \"id\": 14, \"name\": \"Semester\"}], \"textElement\": {\"guid\": \"{769B1D22-BB88-4f0e-BDBA-B8A3CBC1B29B}\", \"id\": 40, \"name\": null}}\n{\"connectors\": [48, 49, 50, 51], \"dependent\": {\"guid\": \"{C391110B-69EB-42c5-B7A6-30845B5F13A7}\", \"id\": 17, \"name\": \"Grade\"}, \"determinants\": [{\"guid\": \"{23DF553F-1FE1-4a17-BDD0-1D94CC0920FC}\", \"id\": 3, \"name\": \"MatNr\"}, {\"guid\": \"{07E574D7-AE50-4ba5-AE64-E9EF0A499447}\", \"id\": 13, \"name\": \"Name\"}, {\"guid\": \"{1EE5AD26-1E52-4d52-B1AD-492FC8C7F31A}\", \"id\": 14, \"name\": \"Semester\"}], \"textElement\": {\"guid\": \"{476CA3F9-B1D6-4f20-B58A-A645EE0D60C6}\", \"id\": 41, \"name\": null}}",
+      "ids": [
+        "repo:THRO_Students_and_Lectures.sql"
+      ]
+    },
+    {
+      "id": "erd:{54726C57-1295-4407-B71E-315A5FAF481F}",
+      "title": "Chen-ER-Diagramm Trains",
+      "description": "EA-Diagramm {54726C57-1295-4407-B71E-315A5FAF481F}, Paket Trains. Das Factory-Schema bietet hierfür keine eigenen Element- und Beziehungstypen.\n\nElemente:\nERD_Entity Carriage {1F70E106-1067-426f-8275-1D3BF35C2F32} (isWeakEntity=false)\nERD_Attribute No {2871D1D7-F320-4539-9622-1223C05B8601} (attributeType=primaryKey, commonDataType=integer)\nERD_Entity Train {560AD524-A6B5-4518-92D2-C947E809B5A4} (isWeakEntity=false)\nERD_Attribute Seat_No {7E483FB4-62EF-42b5-9192-9FD1BABE3A86} (attributeType=primaryKey, commonDataType=integer)\nERD_Attribute Label {928AF3AA-B451-4e02-AE9B-CCE2B610706E} (attributeType=primaryKey, commonDataType=text)\nERD_Attribute Train_No {C985A4EB-E43E-4156-AEAC-14F2CD30799E} (attributeType=primaryKey, commonDataType=integer)\nERD_Entity Seat {D1EBC00B-E650-4a81-953B-87391C0BCE0B} (isWeakEntity=true)\nERD_Entity Feature {D4B8A5A7-D8EF-4116-8CE4-40C32F5F133E} (isWeakEntity=false)\nERD_Attribute Manufacturing_Date {E8D89F54-87D8-4634-8821-73AB3D7D8EBD} (attributeType=normal, commonDataType=date)\nERD_Attribute Operator {EA7AD480-E91A-40d6-8C8A-EA230B7290A6} (attributeType=normal, commonDataType=text)\nERD_Attribute is_Window {EC8717EA-6B75-4727-B496-05B47556FD47} (attributeType=normal, commonDataType=binary)\n\nBeziehungen:\nSeat ↔ Seat_No (ERD_Connector) {058790A4-0CB4-4b06-8702-611CAE156CBC}\nTrain ↔ Train_No (ERD_Connector) {0D6761E9-9259-4e0a-813E-A71595ADC495}\nCarriage ↔ Manufacturing_Date (ERD_Connector) {5A6C120B-5EDE-4911-896D-EF8AAC1B7F02}\nCarriage ↔ No (ERD_Connector) {5CD9DA17-9A0F-4e83-B1C5-BC1F5FDFB52E}\nSeat ↔ is_Window (ERD_Connector) {67EAE907-645E-4ff0-8873-C20D90DA683D}\nCarriage ↔ Seat (ERD_Relationship · is_in · 1..* · 1) {7D816830-766F-486e-8344-972C300FC3FD}\nTrain ↔ Operator (ERD_Connector) {80953639-2970-432b-B4FD-C9BE0091006C}\nFeature ↔ Label (ERD_Connector) {A53E3CEA-DFCE-4d65-93BB-53D408EACA62}\nCarriage ↔ Feature (ERD_Relationship · has · 0..* · 0..*) {AB25F299-A617-41a7-83A2-F78B2AE3B8DB}\nTrain ↔ Carriage (ERD_Relationship · consots_of · 1..* · 1) {EA707A8D-BB7C-4457-BCAF-D233E34F1E38}\n\nKeine funktionalen Abhängigkeiten im Diagramm gespeichert.",
+      "ids": [
+        "repo:Trains.sql"
+      ]
+    }
+  ]
+}

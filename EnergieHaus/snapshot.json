@@ -1,0 +1,1666 @@
+{
+  "schemaVersion": 1,
+  "project": "EnergieHaus",
+  "source": {
+    "file": "EnergieHaus.qea",
+    "revision": "917acb5bdbd8",
+    "sha256": "917acb5bdbd865a081bdc139e4bd1a01b66e05251edefed9164d5ea9b083b093",
+    "eaVersion": "Unbestätigt",
+    "sysmlVersion": "Unbestätigt",
+    "analysisSkills": [
+      "ea-model-to-software",
+      "ea-sysml-snapshot",
+      "sysml-analyzer"
+    ]
+  },
+  "elements": [
+    {
+      "id": "repo:src/DashboardPage.h",
+      "type": "implementation",
+      "title": "src/DashboardPage.h",
+      "description": "Repository-Nachweis: src/DashboardPage.h."
+    },
+    {
+      "id": "repo:src/WebDashboard.h",
+      "type": "implementation",
+      "title": "src/WebDashboard.h",
+      "description": "Repository-Nachweis: src/WebDashboard.h.\n\nEA-GUIDs im Quelltext:\n{39BF196D-58D9-4fb0-A9C8-75D603F35C26}\n{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "id": "repo:src/src.ino",
+      "type": "implementation",
+      "title": "src/src.ino",
+      "description": "Repository-Nachweis: src/src.ino.\n\nEA-GUIDs im Quelltext:\n{112E16B5-753F-4723-AA3E-58E19E4C2FA1}\n{195F5082-FBE3-44b6-9C5A-98C43766A934}\n{22FBD138-3660-43d2-8360-867D78AD71E8}\n{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}\n{3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}\n{3AD9E902-C774-421c-8971-AC92FDADAE67}\n{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}\n{43E0374E-1273-43e8-AF8E-31F7AFF22D7A}\n{611EF588-3259-4ba9-AA74-A083E1A6971E}\n{72966322-3954-4ddf-BB71-A4092A66588A}\n{7A0834AD-9F55-4091-B256-AFBC34486540}\n{7C4B27C2-468F-4b3d-9147-83F0296A8BF3}\n{8E1E2718-DC85-4435-825B-5D224A7F1B25}\n{9593559A-2494-43e4-A464-B291AAD3AEFF}\n{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}\n{B1D45D3B-1AA4-40c2-8C68-5E96F195D44D}\n{CA7458F1-DD77-495e-8C12-68D336D47AA2}\n{D1E9160E-80E3-452d-AA93-D50061CD2E09}\n{DF649D28-FEAC-44a8-BE4F-53DF20867067}\n{FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}"
+    },
+    {
+      "id": "{01249C4C-0872-4059-857F-F8A268757359}",
+      "type": "allocation",
+      "title": "Messen und anzeigen → Einzelne Menuinhalte erzeugen",
+      "description": "Messen und anzeigen {9B722FED-E246-4f3b-AEF5-3A61CF4182D9} → Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38} (allocate, {01249C4C-0872-4059-857F-F8A268757359}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}",
+      "type": "usecase",
+      "title": "LED Blinker",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (Association, {9F64C4C7-2535-4ab6-A9FF-73E53E4398D6})"
+    },
+    {
+      "id": "{112E16B5-753F-4723-AA3E-58E19E4C2FA1}",
+      "type": "port",
+      "title": "Fensteraktor",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Fensterstuereung {D1E9160E-80E3-452d-AA93-D50061CD2E09}."
+    },
+    {
+      "id": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}",
+      "type": "port",
+      "title": "Display_out",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{14461EA6-F6A8-4069-B9F6-3042028CFFA2}",
+      "type": "allocation",
+      "title": "Wlan → WLAN",
+      "description": "Wlan {9A18553E-9B08-46e0-86FF-42AB9DAB9131} → WLAN {A42E501D-A97E-4c36-9663-9FD9BACCC17E} (allocate, {14461EA6-F6A8-4069-B9F6-3042028CFFA2}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{15773820-2BE9-412a-9C72-B5F0FEE4D952}",
+      "type": "action",
+      "title": "Eine LED wird aktiviert",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{174D81BA-90E5-41ba-BADC-9C794732CD8E}",
+      "type": "block",
+      "title": "RGB_SK6812_X4",
+      "description": "Modul mit vier einzeln adressierbaren SK6812-RGB-LEDs. Der Sketch verwendet GRB und 800 kHz.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{195F5082-FBE3-44b6-9C5A-98C43766A934}",
+      "type": "connection",
+      "title": "I²C-Anschluss, Adresse 0x28",
+      "description": "RFID Module {5B402D7D-DA57-484f-B4E3-D46D8165BB0C} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {195F5082-FBE3-44b6-9C5A-98C43766A934}) · I²C-Anschluss, Adresse 0x28 · I²C-Anschluss, Adresse 0x27\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{1C108092-0CD9-429d-8F8B-2C081963B048}",
+      "type": "block",
+      "title": "Passive Buzzer Module",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{22FBD138-3660-43d2-8360-867D78AD71E8}",
+      "type": "connection",
+      "title": "IO14",
+      "description": "PIR Motion Sensor {333B1764-F01A-498c-B58D-709D7990D8B1} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {22FBD138-3660-43d2-8360-867D78AD71E8}) · IO14\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{23C0EC13-77A6-46ca-8D45-58276303FE06}",
+      "type": "action",
+      "title": "Sensorwerte in eine Datenbank schreiben",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Webseite {74086C6B-0DDD-4627-9475-8B8750F230F3}."
+    },
+    {
+      "id": "{257C6C36-42A9-47e9-BBE3-BD672D3FAD38}",
+      "type": "usecase",
+      "title": "Einzelne Menuinhalte erzeugen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDas Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} → Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38} (include, {FF4EEA5C-7470-4582-9AB5-312D730A18B3}) · «include»"
+    },
+    {
+      "id": "{26D1B990-EDE6-41be-81D1-E43DD898F7A0}",
+      "type": "allocation",
+      "title": "Display → I2C1602 LCD Module",
+      "description": "Display {716DAA64-C15F-4911-8450-65BA0C89BF96} → I2C1602 LCD Module {4B17314B-B874-478f-A436-0EEB2A451655} (allocate, {26D1B990-EDE6-41be-81D1-E43DD898F7A0}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{270B8F72-FF2F-4e8e-899F-87589948B8E1}",
+      "type": "allocation",
+      "title": "Webseite darstellen → Webserver",
+      "description": "Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753} → Webserver {DB3ED213-F867-4a4e-8DF7-05898DD2FEA9} (allocate, {270B8F72-FF2F-4e8e-899F-87589948B8E1}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{299201B8-8262-4418-A2A6-91BB5F4FC076}",
+      "type": "block",
+      "title": "Fan 130 Motor",
+      "description": "„130DC Fan motor“, Lüftermodul mit Gleichstrommotor der Baugröße 130 und zwei Steuereingängen. Treiber-IC offen.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{2C0B9BFF-793B-483f-8096-1390894B1B9D}",
+      "type": "allocation",
+      "title": "Werte auf dem Display anzeigen → Einzelne Menuinhalte erzeugen",
+      "description": "Werte auf dem Display anzeigen {C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F} → Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38} (allocate, {2C0B9BFF-793B-483f-8096-1390894B1B9D}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{2E808993-7B9C-413a-B244-EAA0CCD0FF13}",
+      "type": "allocation",
+      "title": "Sensorwerte → Steam Sensor",
+      "description": "Sensorwerte {E7DD6379-1525-4990-A48C-F1FFCDD0D6EB} → Steam Sensor {D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D} (allocate, {2E808993-7B9C-413a-B244-EAA0CCD0FF13}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{2F14730D-0E2B-40d3-8450-C54C3B7447A9}",
+      "type": "allocation",
+      "title": "Sensorwerte → Steam Sensor",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Steam Sensor {D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D} (allocate, {2F14730D-0E2B-40d3-8450-C54C3B7447A9}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{333B1764-F01A-498c-B58D-709D7990D8B1}",
+      "type": "block",
+      "title": "PIR Motion Sensor",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{34B7F345-EC7E-4c9c-8422-AE018C3F7827}",
+      "type": "connection",
+      "title": "in+:IO19, in-:18",
+      "description": "Fan 130 Motor {299201B8-8262-4418-A2A6-91BB5F4FC076} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {34B7F345-EC7E-4c9c-8422-AE018C3F7827}) · in+:IO19, in-:18 · in+:IO19, in-:\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{36DBB076-4AF8-47eb-9027-CC210BC58DE8}",
+      "type": "allocation",
+      "title": "Sensorwerte → Analog Gas SensorMQ2",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → Analog Gas SensorMQ2 {C51C961E-09CB-4bcd-8B69-067DA65E4BB4} (allocate, {36DBB076-4AF8-47eb-9027-CC210BC58DE8}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "type": "block",
+      "title": "LED Lauflicht Komponente",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "type": "allocation",
+      "title": "LED Lauflicht → LED Blinker",
+      "description": "LED Lauflicht {D68793F7-4603-464d-8747-AC73BAEF25D2} → LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77} (allocate, {388B894F-5EB4-4aad-9810-B54C638DF566}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "type": "allocation",
+      "title": "LED Lauflicht → LED Blinker",
+      "description": "LED Lauflicht {D68793F7-4603-464d-8747-AC73BAEF25D2} → LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} (allocate, {392A51EE-A1D3-4d1b-988C-A585DE0E61BE}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}",
+      "type": "connection",
+      "title": "IO26",
+      "description": "RGB_SK6812_X4 {174D81BA-90E5-41ba-BADC-9C794732CD8E} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}) · IO26\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{39BF196D-58D9-4fb0-A9C8-75D603F35C26}",
+      "type": "action",
+      "title": "Sensorwerte lesen mit 4 Herz",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Webseite {74086C6B-0DDD-4627-9475-8B8750F230F3}."
+    },
+    {
+      "id": "{3AD9E902-C774-421c-8971-AC92FDADAE67}",
+      "type": "connection",
+      "title": "Links:IO16, rechts:IO27",
+      "description": "Button Module {7CB0D7B4-C7D5-45ff-A130-1EE2B2F08B66} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {3AD9E902-C774-421c-8971-AC92FDADAE67}) · Links:IO16, rechts:IO27 · ks:\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "type": "block",
+      "title": "Sensor Werte lesen und darstellen",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{40964714-DC69-43b7-85B9-5D1CC634F738}",
+      "type": "allocation",
+      "title": "Sensorwerte → XHT11 Temperature and Humidity Sensor",
+      "description": "Sensorwerte {E7DD6379-1525-4990-A48C-F1FFCDD0D6EB} → XHT11 Temperature and Humidity Sensor {D6737D0B-E86F-439d-856A-C3682DCF0FF6} (allocate, {40964714-DC69-43b7-85B9-5D1CC634F738}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{42DE0AD2-57AE-466c-83D4-8485179E8586}",
+      "type": "connection",
+      "title": "IO12",
+      "description": "Yellow LED Module {570BD4E2-7FA7-4ed8-8B84-4149B196F299} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {42DE0AD2-57AE-466c-83D4-8485179E8586}) · IO12\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{43E0374E-1273-43e8-AF8E-31F7AFF22D7A}",
+      "type": "action",
+      "title": "warte 3s",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Öffne Fenster {611EF588-3259-4ba9-AA74-A083E1A6971E}."
+    },
+    {
+      "id": "{4466F04B-45B8-4d5f-BCF6-EA93F119C475}",
+      "type": "allocation",
+      "title": "Sensorwerte → Analog Gas SensorMQ2",
+      "description": "Sensorwerte {E7DD6379-1525-4990-A48C-F1FFCDD0D6EB} → Analog Gas SensorMQ2 {C51C961E-09CB-4bcd-8B69-067DA65E4BB4} (allocate, {4466F04B-45B8-4d5f-BCF6-EA93F119C475}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{4554C280-75F8-4993-9662-8146D8359223}",
+      "type": "usecase",
+      "title": "Sensorwerte anzeigen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Association, {11D3651F-9BA0-4501-B494-15DFE7CD8931})\nAls separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Usage, {99FAF744-030B-47d6-8BDA-EA0A424E63B9}) · «use»"
+    },
+    {
+      "id": "{484C7F09-2D5A-4d88-ABAF-E1233766C88E}",
+      "type": "action",
+      "title": "Es wird eine Pause eingelegt (aus)",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{4B17314B-B874-478f-A436-0EEB2A451655}",
+      "type": "block",
+      "title": "I2C1602 LCD Module",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{4BF8F7E7-7257-4296-80EF-C0FF883D53E1}",
+      "type": "allocation",
+      "title": "LED Lauflicht Komponente → ESP32 PLUS Development Board",
+      "description": "LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81} → ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (allocate, {4BF8F7E7-7257-4296-80EF-C0FF883D53E1}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{52069DB9-A220-4dba-8185-EC86CE267FE8}",
+      "type": "action",
+      "title": "Die Werte von den Sensoren werden gelesen",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{520F65B8-0498-4332-BE89-C5ED143EAED0}",
+      "type": "allocation",
+      "title": "Sensorwerte → RFID Module",
+      "description": "Sensorwerte {E7DD6379-1525-4990-A48C-F1FFCDD0D6EB} → RFID Module {5B402D7D-DA57-484f-B4E3-D46D8165BB0C} (allocate, {520F65B8-0498-4332-BE89-C5ED143EAED0}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{5345B668-2727-4feb-B6C9-68771B468597}",
+      "type": "allocation",
+      "title": "ID Lesen → RFID Module",
+      "description": "ID Lesen {7A0834AD-9F55-4091-B256-AFBC34486540} → RFID Module {5B402D7D-DA57-484f-B4E3-D46D8165BB0C} (allocate, {5345B668-2727-4feb-B6C9-68771B468597}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{56038032-1725-46aa-B341-AA09B3EE58E8}",
+      "type": "action",
+      "title": "IP Adresse melden",
+      "description": "Sende die IP Adresse der Webseite zusätzlich an mail@khfg.de\n\nEA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Webseite {74086C6B-0DDD-4627-9475-8B8750F230F3}.\n\nWeitere Modellbezüge:\nWeitere Menupunkte {B613C4D0-DDBC-43f4-A3AE-9BFBC0807376} → IP Adresse melden {56038032-1725-46aa-B341-AA09B3EE58E8} (Usage, {9CE69D22-A8F4-4dc9-84CD-42994039FB3F}) · «use»"
+    },
+    {
+      "id": "{570BD4E2-7FA7-4ed8-8B84-4149B196F299}",
+      "type": "block",
+      "title": "Yellow LED Module",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{5B402D7D-DA57-484f-B4E3-D46D8165BB0C}",
+      "type": "block",
+      "title": "RFID Module",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{5B4C4626-7651-49cc-857B-EF778FFE49FA}",
+      "type": "action",
+      "title": "Erzeuge eine Webseite und zeige die Sensorwerte aus der Datenbank in einem Dashbord an.",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Webseite {74086C6B-0DDD-4627-9475-8B8750F230F3}."
+    },
+    {
+      "id": "{5C09886F-1406-41cb-B389-38BF566B3D3A}",
+      "type": "action",
+      "title": "erster menupunkt",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}.\n\nWeitere Modellbezüge:\nerster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} → Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07} (trace, {8F1D6652-6F1F-4de7-AD35-4AAB6DB2743A}) · «trace»"
+    },
+    {
+      "id": "{61164040-73FA-498f-83CB-A1B4A153C1E5}",
+      "type": "action",
+      "title": "Startbildschirm",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}."
+    },
+    {
+      "id": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "type": "activity",
+      "title": "Öffne Fenster",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Fenster öffnen {ECE02E05-BA23-4a88-9C5A-0B5E772881CD}.\n\nModellierte Flüsse:\nÖffne das Fenster {E1A8709E-4C0C-44b5-8D06-AABABCF33B0A} → warte 3s {43E0374E-1273-43e8-AF8E-31F7AFF22D7A} (ControlFlow, {2E82D32F-E0C7-4f01-8AEE-0EB2921DB3B5})\nLies 24973d3f am rfid sensor {B1D45D3B-1AA4-40c2-8C68-5E96F195D44D} → Öffne das Fenster {E1A8709E-4C0C-44b5-8D06-AABABCF33B0A} (ControlFlow, {8782C0F7-1551-471b-8245-576F1265EC49})\nActivityInitial {425AAD7F-55EB-4495-A5BD-64C34D35C473} → Lies 24973d3f am rfid sensor {B1D45D3B-1AA4-40c2-8C68-5E96F195D44D} (ControlFlow, {88CECBA8-7A5F-4a99-8528-14CC6B36E0D3})\nwarte 3s {43E0374E-1273-43e8-AF8E-31F7AFF22D7A} → schließ das Fenster {DB3B0BC6-4F52-40e0-B6E4-545605EB9835} (ControlFlow, {B0DD1A4E-8545-4809-B0AE-55848BF02E5C})\nschließ das Fenster {DB3B0BC6-4F52-40e0-B6E4-545605EB9835} → ActivityFinal {6D0166E1-A991-4603-9079-7D26AA71E11D} (ControlFlow, {FFDAD2E1-7D4F-494d-9D4B-B25CE3C744BA})"
+    },
+    {
+      "id": "{6773FF8B-C80F-418c-9C99-F26D8A99907C}",
+      "type": "allocation",
+      "title": "Sensor Werte lesen und darstellen → ESP32 PLUS Development Board",
+      "description": "Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE} → ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (allocate, {6773FF8B-C80F-418c-9C99-F26D8A99907C}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{6AF61FDE-D2DC-4a16-A625-4A7DAC522088}",
+      "type": "allocation",
+      "title": "Sensorwerte → PIR Motion Sensor",
+      "description": "Sensorwerte {E7DD6379-1525-4990-A48C-F1FFCDD0D6EB} → PIR Motion Sensor {333B1764-F01A-498c-B58D-709D7990D8B1} (allocate, {6AF61FDE-D2DC-4a16-A625-4A7DAC522088}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "type": "activity",
+      "title": "Menusteuerung",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F}.\n\nModellierte Flüsse:\nErzeuge einen Startbildschirm und zeige ihn an. {CA7458F1-DD77-495e-8C12-68D336D47AA2} → Startbildschirm {61164040-73FA-498f-83CB-A1B4A153C1E5} (ControlFlow, {07E06939-FEDB-4bfb-B4A9-3B36673D8B3A})\nleft {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} → Startbildschirm {61164040-73FA-498f-83CB-A1B4A153C1E5} (ControlFlow, {0BD63AAE-D792-47f1-82A7-EF424CBED14F})\nweitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} → right {EFDD101F-1354-4b8d-BD69-081160E213F3} (ControlFlow, {15CE5D49-88E0-48f1-8EAC-5BCF2F4C6796})\nleft {9100077D-5F0E-4097-AD4E-D7ACAF2E5583} → weitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} (ControlFlow, {1F69319F-B66D-4734-A342-878E895C4830})\nweitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} → left {42C4C996-1F43-41d6-BAB5-A1C2716ED681} (ControlFlow, {20426FE4-CFA0-40b1-9946-261AAA392CF1})\nright {79C83DBB-57B2-47cf-B539-B565D636AE05} → weitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} (ControlFlow, {2821875D-2EEE-4866-A4F8-57A380082D73})\nerster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} → right {79C83DBB-57B2-47cf-B539-B565D636AE05} (ControlFlow, {31328137-25EF-401e-ABD6-B75FFEB31490})\nright {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} → Als separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} (ControlFlow, {4B91CED3-549F-466c-ADCC-DC9514140A80})\nright {EFDD101F-1354-4b8d-BD69-081160E213F3} → Startbildschirm {61164040-73FA-498f-83CB-A1B4A153C1E5} (ControlFlow, {4C095905-094B-4729-B046-B917ADE49D4F})\nActivityInitial {3306B6CF-6B36-49e6-82FF-663BF1058725} → Erzeuge einen Startbildschirm und zeige ihn an. {CA7458F1-DD77-495e-8C12-68D336D47AA2} (ControlFlow, {710CBA9C-3125-444c-AE88-42F4A190B8DF})\nleft {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} → erster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} (ControlFlow, {76A40112-C40E-4431-BCED-17285FCCAFFA})\nStartbildschirm {61164040-73FA-498f-83CB-A1B4A153C1E5} → left {9100077D-5F0E-4097-AD4E-D7ACAF2E5583} (ControlFlow, {7922C4FD-FF8B-4e72-BD46-3C0FCEA85CC3})\nStartbildschirm {61164040-73FA-498f-83CB-A1B4A153C1E5} → right {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} (ControlFlow, {94AFC938-B295-4ae2-8860-8B35D6DFF660})\nAls separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → left {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} (ControlFlow, {AA0C3578-516B-49a6-A461-41939194C58D})\nleft {42C4C996-1F43-41d6-BAB5-A1C2716ED681} → erster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} (ControlFlow, {DDDD77E2-AE50-47e4-9DA7-7CA64BA226AF})\nright {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} → erster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} (ControlFlow, {F880E6F9-F7F8-4c14-9F03-592560634C3E})"
+    },
+    {
+      "id": "{6C02AD92-32A3-4c73-A01D-9DB98DDB9EA0}",
+      "type": "allocation",
+      "title": "Sensorwerte → RFID Module",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → RFID Module {5B402D7D-DA57-484f-B4E3-D46D8165BB0C} (allocate, {6C02AD92-32A3-4c73-A01D-9DB98DDB9EA0}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "type": "allocation",
+      "title": "LED Blinker → LED Lauflicht Komponente",
+      "description": "LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495} → LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81} (allocate, {6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{702AF6FD-7628-4a00-95F0-CC32C1212210}",
+      "type": "allocation",
+      "title": "Webseite → Webseite darstellen",
+      "description": "Webseite {74086C6B-0DDD-4627-9475-8B8750F230F3} → Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753} (allocate, {702AF6FD-7628-4a00-95F0-CC32C1212210}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{71603DB8-B01A-43e9-8CF9-B459E7A14EC0}",
+      "type": "requirement",
+      "title": "Werte eines Sensors ermitteln",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{716DAA64-C15F-4911-8450-65BA0C89BF96}",
+      "type": "port",
+      "title": "Display",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}."
+    },
+    {
+      "id": "{72966322-3954-4ddf-BB71-A4092A66588A}",
+      "type": "connection",
+      "title": "IO5",
+      "description": "Servo Fenster {D869D530-853C-4f6b-9AFD-0300ACE5D8AD} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {72966322-3954-4ddf-BB71-A4092A66588A}) · IO5\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{734C766E-335C-4c8d-BA45-C19D798ED279}",
+      "type": "block",
+      "title": "Datenbank",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture.\n\nÜbergeordnet: ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86}."
+    },
+    {
+      "id": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "type": "activity",
+      "title": "Webseite",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Informationen über eine Webseite abrufen {8C4C0424-3423-4c46-9379-ECE9F26EA7C6}.\n\nModellierte Flüsse:\nSensorwerte in eine Datenbank schreiben {23C0EC13-77A6-46ca-8D45-58276303FE06} → Sensorwerte lesen mit 4 Herz {39BF196D-58D9-4fb0-A9C8-75D603F35C26} (ControlFlow, {1FB06A4D-48E0-4163-968C-70633B2F0033})\nActivityInitial {CBD66A8D-DDE4-47fb-8EEA-16C443A2C8B0} → Sensorwerte lesen mit 4 Herz {39BF196D-58D9-4fb0-A9C8-75D603F35C26} (ControlFlow, {387040E1-BB78-44cd-95D8-4A2B6426AD8A})\nActivityInitial {CBD66A8D-DDE4-47fb-8EEA-16C443A2C8B0} → Erzeuge eine Webseite und zeige die Sensorwerte aus der Datenbank in einem Dashbord an. {5B4C4626-7651-49cc-857B-EF778FFE49FA} (ControlFlow, {60237A6D-FD7B-4767-95D7-F9DCA807E483})\nActivityInitial {CBD66A8D-DDE4-47fb-8EEA-16C443A2C8B0} → IP Adresse melden {56038032-1725-46aa-B341-AA09B3EE58E8} (ControlFlow, {AE7C9326-E594-4565-BA82-9DFDBC0DB436})\nSensorwerte lesen mit 4 Herz {39BF196D-58D9-4fb0-A9C8-75D603F35C26} → Sensorwerte in eine Datenbank schreiben {23C0EC13-77A6-46ca-8D45-58276303FE06} (ControlFlow, {C5E1B2BD-E0C7-4987-B39A-682D334091FC})"
+    },
+    {
+      "id": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "type": "allocation",
+      "title": "Interagieren → Sensor Werte lesen und darstellen",
+      "description": "Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F} → Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE} (allocate, {765D4E14-2B81-4a49-BDBF-16762137862B}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{7A0834AD-9F55-4091-B256-AFBC34486540}",
+      "type": "port",
+      "title": "ID Lesen",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Fensterstuereung {D1E9160E-80E3-452d-AA93-D50061CD2E09}."
+    },
+    {
+      "id": "{7A70C6BE-664D-443c-91D8-94C139596673}",
+      "type": "requirement",
+      "title": "Benutzerinteraktionen verwalten",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{7AC97554-E374-426a-A144-7C3078CAFF86}",
+      "type": "block",
+      "title": "ESP32 PLUS Development Board",
+      "description": "Keyestudio ESP32 PLUS Development Board, KS5016, mit Espressif ESP32-WROOM-32\n\nI2C Pins: \nGPIO21, I²C-Daten\nGPIO22, I²C-Takt\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{7C4B27C2-468F-4b3d-9147-83F0296A8BF3}",
+      "type": "connection",
+      "title": "IO17",
+      "description": "XHT11 Temperature and Humidity Sensor {D6737D0B-E86F-439d-856A-C3682DCF0FF6} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {7C4B27C2-468F-4b3d-9147-83F0296A8BF3}) · IO17 · S/\n\nIO17\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{7CB0D7B4-C7D5-45ff-A130-1EE2B2F08B66}",
+      "type": "block",
+      "title": "Button Module",
+      "description": "zwei Buttons, Links und Rechts\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{7CF7329E-09F1-4d4d-9FE0-F9E42BCFAB5D}",
+      "type": "requirement",
+      "title": "Fenstersteuerung",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{8C4C0424-3423-4c46-9379-ECE9F26EA7C6}",
+      "type": "usecase",
+      "title": "Informationen über eine Webseite abrufen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ Informationen über eine Webseite abrufen {8C4C0424-3423-4c46-9379-ECE9F26EA7C6} (Association, {A27F535D-5970-4c5d-B521-F48785C0772C})"
+    },
+    {
+      "id": "{8E1E2718-DC85-4435-825B-5D224A7F1B25}",
+      "type": "connection",
+      "title": "IO34",
+      "description": "Steam Sensor {D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {8E1E2718-DC85-4435-825B-5D224A7F1B25}) · IO34\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{93FD043D-C71B-42ff-9C5A-3F65E2182783}",
+      "type": "allocation",
+      "title": "Werte eines Sensors ermitteln → Einzelne Menuinhalte erzeugen",
+      "description": "Werte eines Sensors ermitteln {71603DB8-B01A-43e9-8CF9-B459E7A14EC0} → Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38} (allocate, {93FD043D-C71B-42ff-9C5A-3F65E2182783}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{9593559A-2494-43e4-A464-B291AAD3AEFF}",
+      "type": "action",
+      "title": "Werte darstellen",
+      "description": "Die Werte der Sensoren werden übersichtlich auf dem Display dargestellt. Es ist erkennbar, welche Werte zu welchem Sensor gehören. Farben grün, gelb und rot lassen erkennen, ob der Sensorwert sich nicht, leicht oder drastisch verändert. \nAlternativ für monochrome Darstellung, verwende Pfeil nach rechts für gleichbleibend, Pfeil nach oben für steigend, Pfeil nach unten für sinkend. \nFalls Sensorwerte keinen skalierten Wert haben, sondern diskrete werte, wie z.B. Werte eines IR Empfängers entfallen die Pfeile. Zeige stattdessen die Empfangenen Werte hexadezimal dar.\n Jeder Wert auf einem separaten Screen. Überschrift, Sensorwert und Verlaufsdiagramm.\nBei kontinuielrichen Werten so schnell wie die Sensorgeschwindigkeit.\nBei diskreten Werten ohne Verlaufskuve im Diagramm, sondern mit einer Liste der nacheinander gedrückten Werte.\n\nEA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{9A18553E-9B08-46e0-86FF-42AB9DAB9131}",
+      "type": "port",
+      "title": "Wlan",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753}."
+    },
+    {
+      "id": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "type": "requirement",
+      "title": "Messen und anzeigen",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "type": "block",
+      "title": "Das Menu steuern",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{9EBAD3E2-B547-469e-B3FF-AA98E3E6772F}",
+      "type": "port",
+      "title": "Knopf_LED",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}."
+    },
+    {
+      "id": "{9F66E451-D721-4e55-B8D4-732949B93054}",
+      "type": "allocation",
+      "title": "Menuinhalte → Das Menu steuern",
+      "description": "Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07} → Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3} (allocate, {9F66E451-D721-4e55-B8D4-732949B93054}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{A06875D5-5592-4004-8FDB-A47D752D02F4}",
+      "type": "block",
+      "title": "Servo Tür",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{A42E501D-A97E-4c36-9663-9FD9BACCC17E}",
+      "type": "block",
+      "title": "WLAN",
+      "description": "Netz: Schnitzel\nPW: Pommes3000\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture.\n\nÜbergeordnet: ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86}."
+    },
+    {
+      "id": "{A549BB0C-FC3C-4776-828D-2612791787C5}",
+      "type": "allocation",
+      "title": "Werte auf dem Display anzeigen → Das Menu bedienen",
+      "description": "Werte auf dem Display anzeigen {C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F} → Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} (allocate, {A549BB0C-FC3C-4776-828D-2612791787C5}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{A7E1D4DB-F279-4d4a-87E5-94DEAB17376F}",
+      "type": "action",
+      "title": "Die LED wird wieder ausgeschaltet",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{ABD4EE25-1CE3-43d6-8A6B-0BADD85D6256}",
+      "type": "connection",
+      "title": "IO25",
+      "description": "Passive Buzzer Module {1C108092-0CD9-429d-8F8B-2C081963B048} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {ABD4EE25-1CE3-43d6-8A6B-0BADD85D6256}) · IO25\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}",
+      "type": "port",
+      "title": "Tasten_in",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{B09153D7-5619-4af6-BBCC-18A5001A5F9A}",
+      "type": "allocation",
+      "title": "Webseite darstellen → WLAN",
+      "description": "Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753} → WLAN {A42E501D-A97E-4c36-9663-9FD9BACCC17E} (allocate, {B09153D7-5619-4af6-BBCC-18A5001A5F9A}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B1D45D3B-1AA4-40c2-8C68-5E96F195D44D}",
+      "type": "action",
+      "title": "Lies 24973d3f am rfid sensor",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Öffne Fenster {611EF588-3259-4ba9-AA74-A083E1A6971E}."
+    },
+    {
+      "id": "{B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF}",
+      "type": "action",
+      "title": "Als separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt.",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07}.\n\nWeitere Modellbezüge:\nAls separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223} (Usage, {99FAF744-030B-47d6-8BDA-EA0A424E63B9}) · «use»"
+    },
+    {
+      "id": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "type": "activity",
+      "title": "LED Blinker",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {0BE347B8-8476-48f6-B7DC-8F315C306C77}.\n\nModellierte Flüsse:\nEine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} → Tast wird nochmal gedrückt {BEFF3E60-7FC4-4a24-B559-F61D11C6A13B} (ControlFlow, {057173A0-6643-4965-8039-C5230AC64F06})\nTast wird nochmal gedrückt {BEFF3E60-7FC4-4a24-B559-F61D11C6A13B} → ActivityFinal {33EE4C6F-2A72-423f-B56D-8AAF0C39D380} (ControlFlow, {0FD49AD5-9B08-4504-8A4B-01358357E54E})\nDie LED wird wieder ausgeschaltet {A7E1D4DB-F279-4d4a-87E5-94DEAB17376F} → Es wird eine Pause eingelegt (aus) {484C7F09-2D5A-4d88-ABAF-E1233766C88E} (ControlFlow, {115B5935-865F-4945-A117-B01ECD3F6719})\nEine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} → Es wird eine Pause eingelegt (an) {BDEB18E4-0AE9-47ea-92C5-580183FD5451} (ControlFlow, {1B4BE85E-A8F1-4af7-9DFD-3A0BF5F2D1B5})\nTaste wird gedrückt {C7DAA977-6240-4f0d-9372-3C4DE736B4FB} → Eine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} (ControlFlow, {3611AFB5-63F1-4dd8-AFD6-EDD2A9A471DC})\nEs wird eine Pause eingelegt (aus) {484C7F09-2D5A-4d88-ABAF-E1233766C88E} → Eine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} (ControlFlow, {4D2F0792-AC59-4465-8B79-B2F342E3A314})\nActivityInitial {9BEF48E5-6A84-4f0b-9B1B-6C2C2900A3F8} → Eine LED wird aktiviert {15773820-2BE9-412a-9C72-B5F0FEE4D952} (ControlFlow, {6C7DE876-FD58-43a2-8DA8-E2132F0A63F3})\nActivityInitial {9BEF48E5-6A84-4f0b-9B1B-6C2C2900A3F8} → Taste wird gedrückt {C7DAA977-6240-4f0d-9372-3C4DE736B4FB} (ControlFlow, {A1FBA37F-3E3C-4e1c-8D8C-F271676AC340})\nEs wird eine Pause eingelegt (an) {BDEB18E4-0AE9-47ea-92C5-580183FD5451} → Die LED wird wieder ausgeschaltet {A7E1D4DB-F279-4d4a-87E5-94DEAB17376F} (ControlFlow, {E9F53D41-7788-4e8e-92AA-10A148933130})"
+    },
+    {
+      "id": "{B613C4D0-DDBC-43f4-A3AE-9BFBC0807376}",
+      "type": "action",
+      "title": "Weitere Menupunkte",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07}.\n\nWeitere Modellbezüge:\nWeitere Menupunkte {B613C4D0-DDBC-43f4-A3AE-9BFBC0807376} → IP Adresse melden {56038032-1725-46aa-B341-AA09B3EE58E8} (Usage, {9CE69D22-A8F4-4dc9-84CD-42994039FB3F}) · «use»"
+    },
+    {
+      "id": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "type": "activity",
+      "title": "Interagieren",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Sensorwerte anzeigen {4554C280-75F8-4993-9662-8146D8359223}.\n\nModellierte Flüsse:\nDie Werte werden ausgewertet und skaliert {E1DA4403-D4E0-4352-B865-F8EF51ECCB88} → Werte darstellen {9593559A-2494-43e4-A464-B291AAD3AEFF} (ControlFlow, {18A8C836-F4BC-42b7-85D9-E6742C533D48})\nDie Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} → Die Werte werden ausgewertet und skaliert {E1DA4403-D4E0-4352-B865-F8EF51ECCB88} (ControlFlow, {564E524E-70FC-4544-B6E2-5D8A2E71000C})\nActivityInitial {28D97BE1-1923-4140-9272-0B95CCFFF86B} → Die Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} (ControlFlow, {590B6F78-1801-4160-B0B8-694FE7EF2F34})\nWerte darstellen {9593559A-2494-43e4-A464-B291AAD3AEFF} → Die Werte von den Sensoren werden gelesen {52069DB9-A220-4dba-8185-EC86CE267FE8} (ControlFlow, {A255DBD9-14C7-4811-A8BD-09D88118B5A3})"
+    },
+    {
+      "id": "{B78148B3-F773-43ba-B0E4-F72C16A1F6FD}",
+      "type": "allocation",
+      "title": "Display_out → I2C1602 LCD Module",
+      "description": "Display_out {1196EDA3-4115-440c-A6A3-ACE94A8795EA} → I2C1602 LCD Module {4B17314B-B874-478f-A436-0EEB2A451655} (allocate, {B78148B3-F773-43ba-B0E4-F72C16A1F6FD}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{B7AE983C-26DF-4845-BE59-5D10B840EE69}",
+      "type": "allocation",
+      "title": "Fenstersteuerung → Fenster öffnen",
+      "description": "Fenstersteuerung {7CF7329E-09F1-4d4d-9FE0-F9E42BCFAB5D} → Fenster öffnen {ECE02E05-BA23-4a88-9C5A-0B5E772881CD} (allocate, {B7AE983C-26DF-4845-BE59-5D10B840EE69}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{BDEB18E4-0AE9-47ea-92C5-580183FD5451}",
+      "type": "action",
+      "title": "Es wird eine Pause eingelegt (an)",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: LED Blinker {B3D99CB3-0EED-4070-87D3-7B8AC54BB495}."
+    },
+    {
+      "id": "{BEEF154A-EC95-4ab6-AD55-12F18E08C266}",
+      "type": "allocation",
+      "title": "Ausgabe LEDs → RGB_SK6812_X4",
+      "description": "Ausgabe LEDs {F9EB6645-99E9-4f3c-A228-828402C0CFCD} → RGB_SK6812_X4 {174D81BA-90E5-41ba-BADC-9C794732CD8E} (allocate, {BEEF154A-EC95-4ab6-AD55-12F18E08C266}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{C4ACE96E-83B3-4764-982D-55C884B89F2D}",
+      "type": "allocation",
+      "title": "Werte auf einer Webseite anzeigen → Informationen über eine Webseite abrufen",
+      "description": "Werte auf einer Webseite anzeigen {D41D072C-BB7C-42ad-86EA-A2A3867A8DC3} → Informationen über eine Webseite abrufen {8C4C0424-3423-4c46-9379-ECE9F26EA7C6} (allocate, {C4ACE96E-83B3-4764-982D-55C884B89F2D}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{C51C961E-09CB-4bcd-8B69-067DA65E4BB4}",
+      "type": "block",
+      "title": "Analog Gas SensorMQ2",
+      "description": "GAS_MQ2\n\nD\n\nIO23\n\nGPIO23, Digitaleingang\n\nGAS_MQ2\n\nA\n\nFrei\n\nAnalogausgang des Moduls\n\nGAS_MQ2\n\nV\n\nV am Digitalanschluss, 5 V\n\nVersorgung\n\nGAS_MQ2\n\nG\n\nG\n\nMasse\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}",
+      "type": "requirement",
+      "title": "Werte auf dem Display anzeigen",
+      "description": "Erzeuge ein Menu auf einem Display mit Unterseiten\n\nEA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{C6CA1CD1-56F8-4edf-ADB2-FEF33438E32F}",
+      "type": "allocation",
+      "title": "Fensteraktor → Servo Fenster",
+      "description": "Fensteraktor {112E16B5-753F-4723-AA3E-58E19E4C2FA1} → Servo Fenster {D869D530-853C-4f6b-9AFD-0300ACE5D8AD} (allocate, {C6CA1CD1-56F8-4edf-ADB2-FEF33438E32F}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{C8D2045C-0483-4c17-B0EB-9ECFDB1FB144}",
+      "type": "allocation",
+      "title": "Sensorwerte → PIR Motion Sensor",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → PIR Motion Sensor {333B1764-F01A-498c-B58D-709D7990D8B1} (allocate, {C8D2045C-0483-4c17-B0EB-9ECFDB1FB144}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{CA7458F1-DD77-495e-8C12-68D336D47AA2}",
+      "type": "action",
+      "title": "Erzeuge einen Startbildschirm und zeige ihn an.",
+      "description": "Das Projekt heißt EnergieHaus.\n\nEA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}."
+    },
+    {
+      "id": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}",
+      "type": "block",
+      "title": "Fensterstuereung",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}",
+      "type": "port",
+      "title": "Piepser",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}."
+    },
+    {
+      "id": "{D41D072C-BB7C-42ad-86EA-A2A3867A8DC3}",
+      "type": "requirement",
+      "title": "Werte auf einer Webseite anzeigen",
+      "description": "EA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{D4445C5C-713A-4447-969F-EF7659F9CA07}",
+      "type": "activity",
+      "title": "Menuinhalte",
+      "description": "EA-Typ: Activity. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38}.\n\nModellierte Flüsse:\nright {4F419CF3-DC9A-4557-8F4E-12FE7B16F6F4} → Als separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} (ControlFlow, {4B91CED3-549F-466c-ADCC-DC9514140A80})\nAls separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → Weitere Menupunkte {B613C4D0-DDBC-43f4-A3AE-9BFBC0807376} (ControlFlow, {619038FD-5B3D-4faa-A71D-9A04E62AFCA3})\nActivityInitial {A23DFA41-0BA4-4862-B4F8-6CF379BF4F38} → Als separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} (ControlFlow, {6966F3DD-DEBE-4baa-AC0A-1CC81A4B0403})\nAls separate Menupunkte werden die jeweiligen Sensorwerte aus den verlinkten Aktivitäten angezeigt. {B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF} → left {924C3ACD-5B3A-4cc6-8C4A-A2002A588D94} (ControlFlow, {AA0C3578-516B-49a6-A461-41939194C58D})\nWeitere Menupunkte {B613C4D0-DDBC-43f4-A3AE-9BFBC0807376} → ActivityFinal {388E78A6-8ACF-48c9-BDB2-2FF2ABEA3243} (ControlFlow, {E91AC028-5895-4511-93BE-35AE7B7928F1})\n\nWeitere Modellbezüge:\nweitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} → Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07} (trace, {6435259A-273C-45a9-BFD6-3AF976E43540}) · «trace»\nerster menupunkt {5C09886F-1406-41cb-B389-38BF566B3D3A} → Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07} (trace, {8F1D6652-6F1F-4de7-AD35-4AAB6DB2743A}) · «trace»"
+    },
+    {
+      "id": "{D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D}",
+      "type": "block",
+      "title": "Steam Sensor",
+      "description": "Keyestudio „Steam Sensor“, analoges Wasser- und Regentropfensensormodul mit Leiterbahn-Messfläche\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{D6737D0B-E86F-439d-856A-C3682DCF0FF6}",
+      "type": "block",
+      "title": "XHT11 Temperature and Humidity Sensor",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{D68793F7-4603-464d-8747-AC73BAEF25D2}",
+      "type": "requirement",
+      "title": "LED Lauflicht",
+      "description": "Die angeschlossenen LEDs sollen nacheinander aufleuchten.\nWenn das Target es erlaubt, verwende abwechselnde bunte Farben.\nDie LEDs sollen 1s an sein.\nDie Zeitdauer zwischen dem Wechsel der LEDs soll 0.5s sein.\n\nEA-Typ: Requirement «requirement». Modellpaket: Base Architecture."
+    },
+    {
+      "id": "{D869D530-853C-4f6b-9AFD-0300ACE5D8AD}",
+      "type": "block",
+      "title": "Servo Fenster",
+      "description": "EA-Typ: Class «block». Modellpaket: Physical Architecture."
+    },
+    {
+      "id": "{D9F66A07-E851-4f11-924E-20388F3517E2}",
+      "type": "action",
+      "title": "weitere Menupunkte",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}.\n\nWeitere Modellbezüge:\nweitere Menupunkte {D9F66A07-E851-4f11-924E-20388F3517E2} → Menuinhalte {D4445C5C-713A-4447-969F-EF7659F9CA07} (trace, {6435259A-273C-45a9-BFD6-3AF976E43540}) · «trace»"
+    },
+    {
+      "id": "{DAACD227-49F3-4340-AC51-8D28E1862FB6}",
+      "type": "allocation",
+      "title": "Sensorwerte → XHT11 Temperature and Humidity Sensor",
+      "description": "Sensorwerte {FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B} → XHT11 Temperature and Humidity Sensor {D6737D0B-E86F-439d-856A-C3682DCF0FF6} (allocate, {DAACD227-49F3-4340-AC51-8D28E1862FB6}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{DB3B0BC6-4F52-40e0-B6E4-545605EB9835}",
+      "type": "action",
+      "title": "schließ das Fenster",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Öffne Fenster {611EF588-3259-4ba9-AA74-A083E1A6971E}."
+    },
+    {
+      "id": "{DB3ED213-F867-4a4e-8DF7-05898DD2FEA9}",
+      "type": "block",
+      "title": "Webserver",
+      "description": "Verwende den ESPAsyncWebServer.\nAls Datenbank sqlite.\n\nEA-Typ: Class «block». Modellpaket: Physical Architecture.\n\nÜbergeordnet: ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86}."
+    },
+    {
+      "id": "{DDE13A21-2930-49dd-9020-E7F3CBE68E9B}",
+      "type": "allocation",
+      "title": "Das Menu steuern → ESP32 PLUS Development Board",
+      "description": "Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3} → ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (allocate, {DDE13A21-2930-49dd-9020-E7F3CBE68E9B}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{DE525B0B-5302-40db-B23B-1DF41EA71753}",
+      "type": "block",
+      "title": "Webseite darstellen",
+      "description": "EA-Typ: Part. Modellpaket: Logical Architecture."
+    },
+    {
+      "id": "{DF649D28-FEAC-44a8-BE4F-53DF20867067}",
+      "type": "connection",
+      "title": "I²C-Anschluss, Adresse 0x27",
+      "description": "I2C1602 LCD Module {4B17314B-B874-478f-A436-0EEB2A451655} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {DF649D28-FEAC-44a8-BE4F-53DF20867067}) · I²C-Anschluss, Adresse 0x27 · I²C-Anschluss, Adresse 0x28\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{E1A8709E-4C0C-44b5-8D06-AABABCF33B0A}",
+      "type": "action",
+      "title": "Öffne das Fenster",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Öffne Fenster {611EF588-3259-4ba9-AA74-A083E1A6971E}."
+    },
+    {
+      "id": "{E1DA4403-D4E0-4352-B865-F8EF51ECCB88}",
+      "type": "action",
+      "title": "Die Werte werden ausgewertet und skaliert",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{E5F3D9D7-F909-43b0-B5F2-2188BF59EEE5}",
+      "type": "allocation",
+      "title": "Fensterstuereung → ESP32 PLUS Development Board",
+      "description": "Fensterstuereung {D1E9160E-80E3-452d-AA93-D50061CD2E09} → ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (allocate, {E5F3D9D7-F909-43b0-B5F2-2188BF59EEE5}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}",
+      "type": "port",
+      "title": "Sensorwerte",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753}."
+    },
+    {
+      "id": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "type": "allocation",
+      "title": "Menusteuerung → Das Menu steuern",
+      "description": "Menusteuerung {6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F} → Das Menu steuern {9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3} (allocate, {EB870F48-6828-4f8e-8143-B10EA393317A}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{ECE02E05-BA23-4a88-9C5A-0B5E772881CD}",
+      "type": "usecase",
+      "title": "Fenster öffnen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ Fenster öffnen {ECE02E05-BA23-4a88-9C5A-0B5E772881CD} (Association, {BDB5D63C-6CDC-41e3-985E-42E74FA61142})"
+    },
+    {
+      "id": "{EF44B6FA-4AF4-4f09-9A14-6301025F7115}",
+      "type": "allocation",
+      "title": "Öffne Fenster → Fensterstuereung",
+      "description": "Öffne Fenster {611EF588-3259-4ba9-AA74-A083E1A6971E} → Fensterstuereung {D1E9160E-80E3-452d-AA93-D50061CD2E09} (allocate, {EF44B6FA-4AF4-4f09-9A14-6301025F7115}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{F1EE5060-A220-4acb-8E64-B38720DFAE00}",
+      "type": "allocation",
+      "title": "Piepser → Passive Buzzer Module",
+      "description": "Piepser {D3D7A5BB-32FA-4905-B064-81FE232B0A94} → Passive Buzzer Module {1C108092-0CD9-429d-8F8B-2C081963B048} (allocate, {F1EE5060-A220-4acb-8E64-B38720DFAE00}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{F646FDAC-F7F7-436e-B8D0-65E908432292}",
+      "type": "allocation",
+      "title": "Webseite darstellen → Datenbank",
+      "description": "Webseite darstellen {DE525B0B-5302-40db-B23B-1DF41EA71753} → Datenbank {734C766E-335C-4c8d-BA45-C19D798ED279} (allocate, {F646FDAC-F7F7-436e-B8D0-65E908432292}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{F6EC04A4-45B0-417e-A703-E9BFA11DA4E3}",
+      "type": "connection",
+      "title": "IO13",
+      "description": "Servo Tür {A06875D5-5592-4004-8FDB-A47D752D02F4} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {F6EC04A4-45B0-417e-A703-E9BFA11DA4E3}) · IO13\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{F8837599-CF85-4b2a-924D-412E145C9BE9}",
+      "type": "allocation",
+      "title": "Tasten_in → Button Module",
+      "description": "Tasten_in {AEACBF57-83E0-4d0b-8E1F-52A9AF531536} → Button Module {7CB0D7B4-C7D5-45ff-A130-1EE2B2F08B66} (allocate, {F8837599-CF85-4b2a-924D-412E145C9BE9}) · «abstraction» \n«allocate»"
+    },
+    {
+      "id": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}",
+      "type": "port",
+      "title": "Ausgabe LEDs",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: LED Lauflicht Komponente {37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}."
+    },
+    {
+      "id": "{FA3BEBC6-7C75-4d1f-AD05-47D211291D87}",
+      "type": "action",
+      "title": "Pause",
+      "description": "EA-Typ: Action. Modellpaket: Functional Architecture.\n\nÜbergeordnet: Interagieren {B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}."
+    },
+    {
+      "id": "{FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}",
+      "type": "connection",
+      "title": "IO23",
+      "description": "Analog Gas SensorMQ2 {C51C961E-09CB-4bcd-8B69-067DA65E4BB4} ↔ ESP32 PLUS Development Board {7AC97554-E374-426a-A144-7C3078CAFF86} (Association, {FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}) · IO23\n\nEA speichert keine Verbindungsrichtung."
+    },
+    {
+      "id": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}",
+      "type": "usecase",
+      "title": "Das Menu bedienen",
+      "description": "EA-Typ: UseCase. Modellpaket: Functional Architecture.\n\nWeitere Modellbezüge:\nDeveloper {98BB3D93-585B-4480-A085-BCDF1D56EAF2} ↔ Das Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} (Association, {B616A1B0-145E-45c8-82B2-98EC677FFE37})\nDas Menu bedienen {FB7D9A2D-DEDE-441c-A45F-F705188D138F} → Einzelne Menuinhalte erzeugen {257C6C36-42A9-47e9-BBE3-BD672D3FAD38} (include, {FF4EEA5C-7470-4582-9AB5-312D730A18B3}) · «include»"
+    },
+    {
+      "id": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}",
+      "type": "port",
+      "title": "Sensorwerte",
+      "description": "EA-Typ: Port. Modellpaket: Logical Architecture.\n\nÜbergeordnet: Sensor Werte lesen und darstellen {3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}."
+    }
+  ],
+  "links": [
+    {
+      "from": "{01249C4C-0872-4059-857F-F8A268757359}",
+      "kind": "end",
+      "to": "{257C6C36-42A9-47e9-BBE3-BD672D3FAD38}"
+    },
+    {
+      "from": "{01249C4C-0872-4059-857F-F8A268757359}",
+      "kind": "start",
+      "to": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}"
+    },
+    {
+      "from": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}",
+      "kind": "contains",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{14461EA6-F6A8-4069-B9F6-3042028CFFA2}",
+      "kind": "end",
+      "to": "{A42E501D-A97E-4c36-9663-9FD9BACCC17E}"
+    },
+    {
+      "from": "{14461EA6-F6A8-4069-B9F6-3042028CFFA2}",
+      "kind": "start",
+      "to": "{9A18553E-9B08-46e0-86FF-42AB9DAB9131}"
+    },
+    {
+      "from": "{195F5082-FBE3-44b6-9C5A-98C43766A934}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{195F5082-FBE3-44b6-9C5A-98C43766A934}",
+      "kind": "start",
+      "to": "{5B402D7D-DA57-484f-B4E3-D46D8165BB0C}"
+    },
+    {
+      "from": "{22FBD138-3660-43d2-8360-867D78AD71E8}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{22FBD138-3660-43d2-8360-867D78AD71E8}",
+      "kind": "start",
+      "to": "{333B1764-F01A-498c-B58D-709D7990D8B1}"
+    },
+    {
+      "from": "{257C6C36-42A9-47e9-BBE3-BD672D3FAD38}",
+      "kind": "contains",
+      "to": "{D4445C5C-713A-4447-969F-EF7659F9CA07}"
+    },
+    {
+      "from": "{26D1B990-EDE6-41be-81D1-E43DD898F7A0}",
+      "kind": "end",
+      "to": "{4B17314B-B874-478f-A436-0EEB2A451655}"
+    },
+    {
+      "from": "{26D1B990-EDE6-41be-81D1-E43DD898F7A0}",
+      "kind": "start",
+      "to": "{716DAA64-C15F-4911-8450-65BA0C89BF96}"
+    },
+    {
+      "from": "{270B8F72-FF2F-4e8e-899F-87589948B8E1}",
+      "kind": "end",
+      "to": "{DB3ED213-F867-4a4e-8DF7-05898DD2FEA9}"
+    },
+    {
+      "from": "{270B8F72-FF2F-4e8e-899F-87589948B8E1}",
+      "kind": "start",
+      "to": "{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "from": "{2C0B9BFF-793B-483f-8096-1390894B1B9D}",
+      "kind": "end",
+      "to": "{257C6C36-42A9-47e9-BBE3-BD672D3FAD38}"
+    },
+    {
+      "from": "{2C0B9BFF-793B-483f-8096-1390894B1B9D}",
+      "kind": "start",
+      "to": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}"
+    },
+    {
+      "from": "{2E808993-7B9C-413a-B244-EAA0CCD0FF13}",
+      "kind": "end",
+      "to": "{D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D}"
+    },
+    {
+      "from": "{2E808993-7B9C-413a-B244-EAA0CCD0FF13}",
+      "kind": "start",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{2F14730D-0E2B-40d3-8450-C54C3B7447A9}",
+      "kind": "end",
+      "to": "{D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D}"
+    },
+    {
+      "from": "{2F14730D-0E2B-40d3-8450-C54C3B7447A9}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{34B7F345-EC7E-4c9c-8422-AE018C3F7827}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{34B7F345-EC7E-4c9c-8422-AE018C3F7827}",
+      "kind": "start",
+      "to": "{299201B8-8262-4418-A2A6-91BB5F4FC076}"
+    },
+    {
+      "from": "{36DBB076-4AF8-47eb-9027-CC210BC58DE8}",
+      "kind": "end",
+      "to": "{C51C961E-09CB-4bcd-8B69-067DA65E4BB4}"
+    },
+    {
+      "from": "{36DBB076-4AF8-47eb-9027-CC210BC58DE8}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "kind": "owns",
+      "to": "{9EBAD3E2-B547-469e-B3FF-AA98E3E6772F}"
+    },
+    {
+      "from": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}",
+      "kind": "owns",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "kind": "end",
+      "to": "{0BE347B8-8476-48f6-B7DC-8F315C306C77}"
+    },
+    {
+      "from": "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+      "kind": "start",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "kind": "end",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}",
+      "kind": "start",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}",
+      "kind": "start",
+      "to": "{174D81BA-90E5-41ba-BADC-9C794732CD8E}"
+    },
+    {
+      "from": "{3AD9E902-C774-421c-8971-AC92FDADAE67}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{3AD9E902-C774-421c-8971-AC92FDADAE67}",
+      "kind": "start",
+      "to": "{7CB0D7B4-C7D5-45ff-A130-1EE2B2F08B66}"
+    },
+    {
+      "from": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "kind": "owns",
+      "to": "{716DAA64-C15F-4911-8450-65BA0C89BF96}"
+    },
+    {
+      "from": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}",
+      "kind": "owns",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{40964714-DC69-43b7-85B9-5D1CC634F738}",
+      "kind": "end",
+      "to": "{D6737D0B-E86F-439d-856A-C3682DCF0FF6}"
+    },
+    {
+      "from": "{40964714-DC69-43b7-85B9-5D1CC634F738}",
+      "kind": "start",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{42DE0AD2-57AE-466c-83D4-8485179E8586}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{42DE0AD2-57AE-466c-83D4-8485179E8586}",
+      "kind": "start",
+      "to": "{570BD4E2-7FA7-4ed8-8B84-4149B196F299}"
+    },
+    {
+      "from": "{4466F04B-45B8-4d5f-BCF6-EA93F119C475}",
+      "kind": "end",
+      "to": "{C51C961E-09CB-4bcd-8B69-067DA65E4BB4}"
+    },
+    {
+      "from": "{4466F04B-45B8-4d5f-BCF6-EA93F119C475}",
+      "kind": "start",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{4554C280-75F8-4993-9662-8146D8359223}",
+      "kind": "contains",
+      "to": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}"
+    },
+    {
+      "from": "{4BF8F7E7-7257-4296-80EF-C0FF883D53E1}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{4BF8F7E7-7257-4296-80EF-C0FF883D53E1}",
+      "kind": "start",
+      "to": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}"
+    },
+    {
+      "from": "{520F65B8-0498-4332-BE89-C5ED143EAED0}",
+      "kind": "end",
+      "to": "{5B402D7D-DA57-484f-B4E3-D46D8165BB0C}"
+    },
+    {
+      "from": "{520F65B8-0498-4332-BE89-C5ED143EAED0}",
+      "kind": "start",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{5345B668-2727-4feb-B6C9-68771B468597}",
+      "kind": "end",
+      "to": "{5B402D7D-DA57-484f-B4E3-D46D8165BB0C}"
+    },
+    {
+      "from": "{5345B668-2727-4feb-B6C9-68771B468597}",
+      "kind": "start",
+      "to": "{7A0834AD-9F55-4091-B256-AFBC34486540}"
+    },
+    {
+      "from": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "kind": "allocate",
+      "to": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}"
+    },
+    {
+      "from": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "kind": "contains",
+      "to": "{43E0374E-1273-43e8-AF8E-31F7AFF22D7A}"
+    },
+    {
+      "from": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "kind": "contains",
+      "to": "{B1D45D3B-1AA4-40c2-8C68-5E96F195D44D}"
+    },
+    {
+      "from": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "kind": "contains",
+      "to": "{DB3B0BC6-4F52-40e0-B6E4-545605EB9835}"
+    },
+    {
+      "from": "{611EF588-3259-4ba9-AA74-A083E1A6971E}",
+      "kind": "contains",
+      "to": "{E1A8709E-4C0C-44b5-8D06-AABABCF33B0A}"
+    },
+    {
+      "from": "{6773FF8B-C80F-418c-9C99-F26D8A99907C}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{6773FF8B-C80F-418c-9C99-F26D8A99907C}",
+      "kind": "start",
+      "to": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}"
+    },
+    {
+      "from": "{6AF61FDE-D2DC-4a16-A625-4A7DAC522088}",
+      "kind": "end",
+      "to": "{333B1764-F01A-498c-B58D-709D7990D8B1}"
+    },
+    {
+      "from": "{6AF61FDE-D2DC-4a16-A625-4A7DAC522088}",
+      "kind": "start",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "allocate",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{5C09886F-1406-41cb-B389-38BF566B3D3A}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{61164040-73FA-498f-83CB-A1B4A153C1E5}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{CA7458F1-DD77-495e-8C12-68D336D47AA2}"
+    },
+    {
+      "from": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}",
+      "kind": "contains",
+      "to": "{D9F66A07-E851-4f11-924E-20388F3517E2}"
+    },
+    {
+      "from": "{6C02AD92-32A3-4c73-A01D-9DB98DDB9EA0}",
+      "kind": "end",
+      "to": "{5B402D7D-DA57-484f-B4E3-D46D8165BB0C}"
+    },
+    {
+      "from": "{6C02AD92-32A3-4c73-A01D-9DB98DDB9EA0}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "kind": "end",
+      "to": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}"
+    },
+    {
+      "from": "{6E4A7534-7B40-42ea-B8BC-5D0C4A15895D}",
+      "kind": "start",
+      "to": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}"
+    },
+    {
+      "from": "{702AF6FD-7628-4a00-95F0-CC32C1212210}",
+      "kind": "end",
+      "to": "{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "from": "{702AF6FD-7628-4a00-95F0-CC32C1212210}",
+      "kind": "start",
+      "to": "{74086C6B-0DDD-4627-9475-8B8750F230F3}"
+    },
+    {
+      "from": "{72966322-3954-4ddf-BB71-A4092A66588A}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{72966322-3954-4ddf-BB71-A4092A66588A}",
+      "kind": "start",
+      "to": "{D869D530-853C-4f6b-9AFD-0300ACE5D8AD}"
+    },
+    {
+      "from": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "kind": "allocate",
+      "to": "{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "from": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "kind": "contains",
+      "to": "{23C0EC13-77A6-46ca-8D45-58276303FE06}"
+    },
+    {
+      "from": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "kind": "contains",
+      "to": "{39BF196D-58D9-4fb0-A9C8-75D603F35C26}"
+    },
+    {
+      "from": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "kind": "contains",
+      "to": "{56038032-1725-46aa-B341-AA09B3EE58E8}"
+    },
+    {
+      "from": "{74086C6B-0DDD-4627-9475-8B8750F230F3}",
+      "kind": "contains",
+      "to": "{5B4C4626-7651-49cc-857B-EF778FFE49FA}"
+    },
+    {
+      "from": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "kind": "end",
+      "to": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}"
+    },
+    {
+      "from": "{765D4E14-2B81-4a49-BDBF-16762137862B}",
+      "kind": "start",
+      "to": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}"
+    },
+    {
+      "from": "{7A70C6BE-664D-443c-91D8-94C139596673}",
+      "kind": "contains",
+      "to": "{7CF7329E-09F1-4d4d-9FE0-F9E42BCFAB5D}"
+    },
+    {
+      "from": "{7A70C6BE-664D-443c-91D8-94C139596673}",
+      "kind": "contains",
+      "to": "{D68793F7-4603-464d-8747-AC73BAEF25D2}"
+    },
+    {
+      "from": "{7AC97554-E374-426a-A144-7C3078CAFF86}",
+      "kind": "contains",
+      "to": "{734C766E-335C-4c8d-BA45-C19D798ED279}"
+    },
+    {
+      "from": "{7AC97554-E374-426a-A144-7C3078CAFF86}",
+      "kind": "contains",
+      "to": "{A42E501D-A97E-4c36-9663-9FD9BACCC17E}"
+    },
+    {
+      "from": "{7AC97554-E374-426a-A144-7C3078CAFF86}",
+      "kind": "contains",
+      "to": "{DB3ED213-F867-4a4e-8DF7-05898DD2FEA9}"
+    },
+    {
+      "from": "{7C4B27C2-468F-4b3d-9147-83F0296A8BF3}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{7C4B27C2-468F-4b3d-9147-83F0296A8BF3}",
+      "kind": "start",
+      "to": "{D6737D0B-E86F-439d-856A-C3682DCF0FF6}"
+    },
+    {
+      "from": "{8C4C0424-3423-4c46-9379-ECE9F26EA7C6}",
+      "kind": "contains",
+      "to": "{74086C6B-0DDD-4627-9475-8B8750F230F3}"
+    },
+    {
+      "from": "{8E1E2718-DC85-4435-825B-5D224A7F1B25}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{8E1E2718-DC85-4435-825B-5D224A7F1B25}",
+      "kind": "start",
+      "to": "{D5986ACD-477F-4f47-BE8E-EB4A13ABCA0D}"
+    },
+    {
+      "from": "{93FD043D-C71B-42ff-9C5A-3F65E2182783}",
+      "kind": "end",
+      "to": "{257C6C36-42A9-47e9-BBE3-BD672D3FAD38}"
+    },
+    {
+      "from": "{93FD043D-C71B-42ff-9C5A-3F65E2182783}",
+      "kind": "start",
+      "to": "{71603DB8-B01A-43e9-8CF9-B459E7A14EC0}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{71603DB8-B01A-43e9-8CF9-B459E7A14EC0}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}"
+    },
+    {
+      "from": "{9B722FED-E246-4f3b-AEF5-3A61CF4182D9}",
+      "kind": "contains",
+      "to": "{D41D072C-BB7C-42ad-86EA-A2A3867A8DC3}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}"
+    },
+    {
+      "from": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}",
+      "kind": "owns",
+      "to": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}"
+    },
+    {
+      "from": "{9F66E451-D721-4e55-B8D4-732949B93054}",
+      "kind": "end",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{9F66E451-D721-4e55-B8D4-732949B93054}",
+      "kind": "start",
+      "to": "{D4445C5C-713A-4447-969F-EF7659F9CA07}"
+    },
+    {
+      "from": "{A549BB0C-FC3C-4776-828D-2612791787C5}",
+      "kind": "end",
+      "to": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}"
+    },
+    {
+      "from": "{A549BB0C-FC3C-4776-828D-2612791787C5}",
+      "kind": "start",
+      "to": "{C5DE90DD-C1CB-4544-AD2F-FB52C035BC0F}"
+    },
+    {
+      "from": "{ABD4EE25-1CE3-43d6-8A6B-0BADD85D6256}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{ABD4EE25-1CE3-43d6-8A6B-0BADD85D6256}",
+      "kind": "start",
+      "to": "{1C108092-0CD9-429d-8F8B-2C081963B048}"
+    },
+    {
+      "from": "{B09153D7-5619-4af6-BBCC-18A5001A5F9A}",
+      "kind": "end",
+      "to": "{A42E501D-A97E-4c36-9663-9FD9BACCC17E}"
+    },
+    {
+      "from": "{B09153D7-5619-4af6-BBCC-18A5001A5F9A}",
+      "kind": "start",
+      "to": "{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "allocate",
+      "to": "{37F33EDD-6C98-4c1a-ABF2-1099A43DEE81}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{15773820-2BE9-412a-9C72-B5F0FEE4D952}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{484C7F09-2D5A-4d88-ABAF-E1233766C88E}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{A7E1D4DB-F279-4d4a-87E5-94DEAB17376F}"
+    },
+    {
+      "from": "{B3D99CB3-0EED-4070-87D3-7B8AC54BB495}",
+      "kind": "contains",
+      "to": "{BDEB18E4-0AE9-47ea-92C5-580183FD5451}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "allocate",
+      "to": "{3E9A9D66-B099-4ae4-9F8F-BE0EAE521DDE}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{52069DB9-A220-4dba-8185-EC86CE267FE8}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{9593559A-2494-43e4-A464-B291AAD3AEFF}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{E1DA4403-D4E0-4352-B865-F8EF51ECCB88}"
+    },
+    {
+      "from": "{B6EA93CC-C7AB-44f7-A2CB-0B9CA74CA46F}",
+      "kind": "contains",
+      "to": "{FA3BEBC6-7C75-4d1f-AD05-47D211291D87}"
+    },
+    {
+      "from": "{B78148B3-F773-43ba-B0E4-F72C16A1F6FD}",
+      "kind": "end",
+      "to": "{4B17314B-B874-478f-A436-0EEB2A451655}"
+    },
+    {
+      "from": "{B78148B3-F773-43ba-B0E4-F72C16A1F6FD}",
+      "kind": "start",
+      "to": "{1196EDA3-4115-440c-A6A3-ACE94A8795EA}"
+    },
+    {
+      "from": "{B7AE983C-26DF-4845-BE59-5D10B840EE69}",
+      "kind": "end",
+      "to": "{ECE02E05-BA23-4a88-9C5A-0B5E772881CD}"
+    },
+    {
+      "from": "{B7AE983C-26DF-4845-BE59-5D10B840EE69}",
+      "kind": "start",
+      "to": "{7CF7329E-09F1-4d4d-9FE0-F9E42BCFAB5D}"
+    },
+    {
+      "from": "{BEEF154A-EC95-4ab6-AD55-12F18E08C266}",
+      "kind": "end",
+      "to": "{174D81BA-90E5-41ba-BADC-9C794732CD8E}"
+    },
+    {
+      "from": "{BEEF154A-EC95-4ab6-AD55-12F18E08C266}",
+      "kind": "start",
+      "to": "{F9EB6645-99E9-4f3c-A228-828402C0CFCD}"
+    },
+    {
+      "from": "{C4ACE96E-83B3-4764-982D-55C884B89F2D}",
+      "kind": "end",
+      "to": "{8C4C0424-3423-4c46-9379-ECE9F26EA7C6}"
+    },
+    {
+      "from": "{C4ACE96E-83B3-4764-982D-55C884B89F2D}",
+      "kind": "start",
+      "to": "{D41D072C-BB7C-42ad-86EA-A2A3867A8DC3}"
+    },
+    {
+      "from": "{C6CA1CD1-56F8-4edf-ADB2-FEF33438E32F}",
+      "kind": "end",
+      "to": "{D869D530-853C-4f6b-9AFD-0300ACE5D8AD}"
+    },
+    {
+      "from": "{C6CA1CD1-56F8-4edf-ADB2-FEF33438E32F}",
+      "kind": "start",
+      "to": "{112E16B5-753F-4723-AA3E-58E19E4C2FA1}"
+    },
+    {
+      "from": "{C8D2045C-0483-4c17-B0EB-9ECFDB1FB144}",
+      "kind": "end",
+      "to": "{333B1764-F01A-498c-B58D-709D7990D8B1}"
+    },
+    {
+      "from": "{C8D2045C-0483-4c17-B0EB-9ECFDB1FB144}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}",
+      "kind": "owns",
+      "to": "{112E16B5-753F-4723-AA3E-58E19E4C2FA1}"
+    },
+    {
+      "from": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}",
+      "kind": "owns",
+      "to": "{7A0834AD-9F55-4091-B256-AFBC34486540}"
+    },
+    {
+      "from": "{D4445C5C-713A-4447-969F-EF7659F9CA07}",
+      "kind": "allocate",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{D4445C5C-713A-4447-969F-EF7659F9CA07}",
+      "kind": "contains",
+      "to": "{B2CC07A0-2785-47ed-9AD2-FC9805EF4FCF}"
+    },
+    {
+      "from": "{D4445C5C-713A-4447-969F-EF7659F9CA07}",
+      "kind": "contains",
+      "to": "{B613C4D0-DDBC-43f4-A3AE-9BFBC0807376}"
+    },
+    {
+      "from": "{DAACD227-49F3-4340-AC51-8D28E1862FB6}",
+      "kind": "end",
+      "to": "{D6737D0B-E86F-439d-856A-C3682DCF0FF6}"
+    },
+    {
+      "from": "{DAACD227-49F3-4340-AC51-8D28E1862FB6}",
+      "kind": "start",
+      "to": "{FDC98123-7D7E-4fbc-A8B6-9AF48DB8F53B}"
+    },
+    {
+      "from": "{DDE13A21-2930-49dd-9020-E7F3CBE68E9B}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{DDE13A21-2930-49dd-9020-E7F3CBE68E9B}",
+      "kind": "start",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{DE525B0B-5302-40db-B23B-1DF41EA71753}",
+      "kind": "owns",
+      "to": "{9A18553E-9B08-46e0-86FF-42AB9DAB9131}"
+    },
+    {
+      "from": "{DE525B0B-5302-40db-B23B-1DF41EA71753}",
+      "kind": "owns",
+      "to": "{E7DD6379-1525-4990-A48C-F1FFCDD0D6EB}"
+    },
+    {
+      "from": "{DF649D28-FEAC-44a8-BE4F-53DF20867067}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{DF649D28-FEAC-44a8-BE4F-53DF20867067}",
+      "kind": "start",
+      "to": "{4B17314B-B874-478f-A436-0EEB2A451655}"
+    },
+    {
+      "from": "{E5F3D9D7-F909-43b0-B5F2-2188BF59EEE5}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{E5F3D9D7-F909-43b0-B5F2-2188BF59EEE5}",
+      "kind": "start",
+      "to": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}"
+    },
+    {
+      "from": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "kind": "end",
+      "to": "{9BEFD1E7-75D3-4ebc-B81F-A8D36F22A0E3}"
+    },
+    {
+      "from": "{EB870F48-6828-4f8e-8143-B10EA393317A}",
+      "kind": "start",
+      "to": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}"
+    },
+    {
+      "from": "{ECE02E05-BA23-4a88-9C5A-0B5E772881CD}",
+      "kind": "contains",
+      "to": "{611EF588-3259-4ba9-AA74-A083E1A6971E}"
+    },
+    {
+      "from": "{EF44B6FA-4AF4-4f09-9A14-6301025F7115}",
+      "kind": "end",
+      "to": "{D1E9160E-80E3-452d-AA93-D50061CD2E09}"
+    },
+    {
+      "from": "{EF44B6FA-4AF4-4f09-9A14-6301025F7115}",
+      "kind": "start",
+      "to": "{611EF588-3259-4ba9-AA74-A083E1A6971E}"
+    },
+    {
+      "from": "{F1EE5060-A220-4acb-8E64-B38720DFAE00}",
+      "kind": "end",
+      "to": "{1C108092-0CD9-429d-8F8B-2C081963B048}"
+    },
+    {
+      "from": "{F1EE5060-A220-4acb-8E64-B38720DFAE00}",
+      "kind": "start",
+      "to": "{D3D7A5BB-32FA-4905-B064-81FE232B0A94}"
+    },
+    {
+      "from": "{F646FDAC-F7F7-436e-B8D0-65E908432292}",
+      "kind": "end",
+      "to": "{734C766E-335C-4c8d-BA45-C19D798ED279}"
+    },
+    {
+      "from": "{F646FDAC-F7F7-436e-B8D0-65E908432292}",
+      "kind": "start",
+      "to": "{DE525B0B-5302-40db-B23B-1DF41EA71753}"
+    },
+    {
+      "from": "{F6EC04A4-45B0-417e-A703-E9BFA11DA4E3}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{F6EC04A4-45B0-417e-A703-E9BFA11DA4E3}",
+      "kind": "start",
+      "to": "{A06875D5-5592-4004-8FDB-A47D752D02F4}"
+    },
+    {
+      "from": "{F8837599-CF85-4b2a-924D-412E145C9BE9}",
+      "kind": "end",
+      "to": "{7CB0D7B4-C7D5-45ff-A130-1EE2B2F08B66}"
+    },
+    {
+      "from": "{F8837599-CF85-4b2a-924D-412E145C9BE9}",
+      "kind": "start",
+      "to": "{AEACBF57-83E0-4d0b-8E1F-52A9AF531536}"
+    },
+    {
+      "from": "{FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}",
+      "kind": "end",
+      "to": "{7AC97554-E374-426a-A144-7C3078CAFF86}"
+    },
+    {
+      "from": "{FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}",
+      "kind": "start",
+      "to": "{C51C961E-09CB-4bcd-8B69-067DA65E4BB4}"
+    },
+    {
+      "from": "{FB7D9A2D-DEDE-441c-A45F-F705188D138F}",
+      "kind": "contains",
+      "to": "{6B4E2C1B-72D2-4db9-9B17-3E401BB8EC3F}"
+    }
+  ],
+  "notes": [
+    {
+      "id": "allocation-types:block:block",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert block → block. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{270B8F72-FF2F-4e8e-899F-87589948B8E1}",
+        "{4BF8F7E7-7257-4296-80EF-C0FF883D53E1}",
+        "{6773FF8B-C80F-418c-9C99-F26D8A99907C}",
+        "{B09153D7-5619-4af6-BBCC-18A5001A5F9A}",
+        "{DDE13A21-2930-49dd-9020-E7F3CBE68E9B}",
+        "{E5F3D9D7-F909-43b0-B5F2-2188BF59EEE5}",
+        "{F646FDAC-F7F7-436e-B8D0-65E908432292}"
+      ]
+    },
+    {
+      "id": "allocation-types:port:block",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert port → block. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{14461EA6-F6A8-4069-B9F6-3042028CFFA2}",
+        "{26D1B990-EDE6-41be-81D1-E43DD898F7A0}",
+        "{2E808993-7B9C-413a-B244-EAA0CCD0FF13}",
+        "{2F14730D-0E2B-40d3-8450-C54C3B7447A9}",
+        "{36DBB076-4AF8-47eb-9027-CC210BC58DE8}",
+        "{40964714-DC69-43b7-85B9-5D1CC634F738}",
+        "{4466F04B-45B8-4d5f-BCF6-EA93F119C475}",
+        "{520F65B8-0498-4332-BE89-C5ED143EAED0}",
+        "{5345B668-2727-4feb-B6C9-68771B468597}",
+        "{6AF61FDE-D2DC-4a16-A625-4A7DAC522088}",
+        "{6C02AD92-32A3-4c73-A01D-9DB98DDB9EA0}",
+        "{B78148B3-F773-43ba-B0E4-F72C16A1F6FD}",
+        "{BEEF154A-EC95-4ab6-AD55-12F18E08C266}",
+        "{C6CA1CD1-56F8-4edf-ADB2-FEF33438E32F}",
+        "{C8D2045C-0483-4c17-B0EB-9ECFDB1FB144}",
+        "{DAACD227-49F3-4340-AC51-8D28E1862FB6}",
+        "{F1EE5060-A220-4acb-8E64-B38720DFAE00}",
+        "{F8837599-CF85-4b2a-924D-412E145C9BE9}"
+      ]
+    },
+    {
+      "id": "allocation-types:requirement:activity",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert requirement → activity. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{392A51EE-A1D3-4d1b-988C-A585DE0E61BE}"
+      ]
+    },
+    {
+      "id": "allocation-types:requirement:usecase",
+      "title": "Weitere modellierte Allokationen",
+      "description": "EA modelliert requirement → usecase. Die Endpunkte sind über start und end erhalten. Die Kante allocate ist für Activity oder Action → Block vorgesehen.",
+      "ids": [
+        "{01249C4C-0872-4059-857F-F8A268757359}",
+        "{2C0B9BFF-793B-483f-8096-1390894B1B9D}",
+        "{388B894F-5EB4-4aad-9810-B54C638DF566}",
+        "{93FD043D-C71B-42ff-9C5A-3F65E2182783}",
+        "{A549BB0C-FC3C-4776-828D-2612791787C5}",
+        "{B7AE983C-26DF-4845-BE59-5D10B840EE69}",
+        "{C4ACE96E-83B3-4764-982D-55C884B89F2D}"
+      ]
+    },
+    {
+      "id": "connector:{17566BF3-CAA1-487a-B527-BCE4B02D779D}",
+      "title": "Nicht auflösbare EA-Endpunkte",
+      "description": "Abstraction {17566BF3-CAA1-487a-B527-BCE4B02D779D}: EA-Objekt-IDs 0 und 0.",
+      "ids": []
+    },
+    {
+      "id": "connector:{619BBEAC-1CDB-4310-9355-5850D0052926}",
+      "title": "Nicht auflösbare EA-Endpunkte",
+      "description": "Dependency {619BBEAC-1CDB-4310-9355-5850D0052926}: EA-Objekt-IDs 0 und 0.",
+      "ids": []
+    },
+    {
+      "id": "connector:{E0139121-4DE9-4771-AD42-B86F9A2691BC}",
+      "title": "Nicht auflösbare EA-Endpunkte",
+      "description": "ControlFlow {E0139121-4DE9-4771-AD42-B86F9A2691BC}: EA-Objekt-IDs 0 und 0.",
+      "ids": []
+    },
+    {
+      "id": "model:test-evidence",
+      "title": "Testnachweise",
+      "description": "Die EA-Quelldatei enthält keine gespeicherten Elementtests.",
+      "ids": []
+    }
+  ]
+}
