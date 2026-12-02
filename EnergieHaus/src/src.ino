@@ -23,6 +23,7 @@ constexpr uint8_t rfidAddress = 0x28;  // {195F5082-FBE3-44b6-9C5A-98C43766A934}
 constexpr uint8_t rgbPin = 26;  // {3932F9B2-1C77-4c04-B108-E1F8E00CFBA2}
 constexpr uint8_t leftPin = 16;
 constexpr uint8_t rightPin = 27;  // {3AD9E902-C774-421c-8971-AC92FDADAE67}
+constexpr uint8_t buzzerPin = 25;  // Passive buzzer {ABD4EE25-1CE3-43d6-8A6B-0BADD85D6256}
 constexpr uint8_t mq2Pin = 23;  // Digital output, {FB47D203-D565-4cc9-A5C8-6D61F4C4D6B4}
 constexpr uint8_t steamPin = 34;  // {8E1E2718-DC85-4435-825B-5D224A7F1B25}
 constexpr uint8_t xhtPin = 17;  // {7C4B27C2-468F-4b3d-9147-83F0296A8BF3}
@@ -61,7 +62,24 @@ class LedChase {
     phaseStartedAt_ = millis();
   }
 
-  void update(uint32_t now) {
+  // While ringing, Klingel's LEDs port {04AA52E0-D43C-45a1-9427-8FCE254E5CE9}
+  // (allocated to the same RGB_SK6812_X4 via {585C2016-6D56-4811-81B8-44269F2006C3})
+  // lights all LEDs together {5A2B09F9-61A1-4c71-B6A8-1FD4DFE8AAF4}; the chase resumes afterwards.
+  void update(uint32_t now, bool ringing) {
+    if (ringing) {
+      if (!ringing_) {
+        pixels_.fill(0x202020);
+        pixels_.show();
+        ringing_ = true;
+      }
+      return;
+    }
+    if (ringing_) {
+      ringing_ = false;
+      show(true);
+      phaseStartedAt_ = now;
+      return;
+    }
     // {175DFE6A-3DAC-49bb-9B32-D899220C8522}, {691C0A29-2193-4279-B423-F4E5F45EC2A1}
     if (now - phaseStartedAt_ < (lit_ ? 1000U : 500U)) {
       return;
@@ -90,6 +108,7 @@ class LedChase {
   uint32_t phaseStartedAt_ = 0;
   uint8_t pixel_ = 0;
   bool lit_ = false;
+  bool ringing_ = false;
 };
 
 class Button {
@@ -102,7 +121,8 @@ class Button {
     changedAt_ = millis();
   }
 
-  bool pressed(uint32_t now) {
+  // Returns true when the debounced state changes.
+  bool update(uint32_t now) {
     const int sample = digitalRead(pin_);
     if (sample != lastSample_) {
       lastSample_ = sample;
@@ -112,14 +132,107 @@ class Button {
       return false;
     }
     stable_ = sample;
-    return stable_ == LOW;
+    return true;
   }
+
+  bool held() const { return stable_ == LOW; }
 
  private:
   const uint8_t pin_;
   int lastSample_ = HIGH;
   int stable_ = HIGH;
   uint32_t changedAt_ = 0;
+};
+
+enum class Navigation : uint8_t { None, Left, Right };
+
+// Button Module shared by Tasten_in {F8837599-CF85-4b2a-924D-412E145C9BE9}
+// and Eingabeknöpfe {5237B716-0B35-47f4-B5FB-25328FDFB809}.
+// A single button navigates on release. A press during which both buttons
+// were held rings the bell and does not navigate.
+class ButtonModule {
+ public:
+  void begin() {
+    left_.begin();
+    right_.begin();
+  }
+
+  Navigation update(uint32_t now) {
+    const bool leftChanged = left_.update(now);
+    const bool rightChanged = right_.update(now);
+    if (bothHeld()) {
+      chord_ = true;
+    }
+    Navigation navigation = Navigation::None;
+    if (!chord_) {
+      if (leftChanged && !left_.held()) {
+        navigation = Navigation::Left;
+      } else if (rightChanged && !right_.held()) {
+        navigation = Navigation::Right;
+      }
+    }
+    if (!left_.held() && !right_.held()) {
+      chord_ = false;
+    }
+    return navigation;
+  }
+
+  bool bothHeld() const { return left_.held() && right_.held(); }
+
+ private:
+  Button left_{leftPin};
+  Button right_{rightPin};
+  bool chord_ = false;
+};
+
+// Klingel {743CC578-25AA-4562-A036-4CF950AD29F5} implements the Klingeln activity
+// {5D681C07-30F0-4504-9174-6D24618A9FDE} for requirement {76FC1515-9CEA-499c-8831-4443E5FC4DAE}:
+// while both buttons are held {7AEBA102-5D41-457b-9A95-36CCD5180C57} the buzzer sounds
+// {08F80DC9-9F4C-4c8c-ACB7-77EF998E68EB}; releasing either button stops it
+// {ACB80E89-CB88-4d03-B04C-D31D51FEC00B}.
+class Doorbell {
+ public:
+  void begin() { silence(); }
+
+  // Buzzer port {BAA6E7AB-B7A9-4383-A128-B04E497E035B} -> passive buzzer
+  // {C35F4CF5-5E78-42e1-AA4B-289816AF3C69}. Returns whether the bell rings.
+  bool update(bool bothHeld) {
+    if (bothHeld == ringing_) {
+      return ringing_;
+    }
+    if (!bothHeld) {
+      silence();
+      Serial.println("Klingel: aus");
+    } else if ((attached_ = ledcAttach(buzzerPin, toneHz, resolution)) &&
+               ledcWriteTone(buzzerPin, toneHz) != 0) {
+      ringing_ = true;
+      Serial.printf("Klingel: an GPIO=%u Hz=%u\n", static_cast<unsigned>(buzzerPin),
+                    static_cast<unsigned>(ledcReadFreq(buzzerPin)));
+    } else {
+      Serial.println("Klingel: buzzer PWM failed");
+      silence();
+      ringing_ = true;  // Keep the LEDs lit for the held chord.
+    }
+    return ringing_;
+  }
+
+ private:
+  // "Ton mit 400 Hz" on Buzzer gibt Ton aus {08F80DC9-9F4C-4c8c-ACB7-77EF998E68EB}.
+  static constexpr uint32_t toneHz = 400;
+  static constexpr uint8_t resolution = 10;
+
+  void silence() {
+    if (attached_) {
+      ledcDetach(buzzerPin);
+      attached_ = false;
+    }
+    pinMode(buzzerPin, OUTPUT);
+    digitalWrite(buzzerPin, LOW);
+    ringing_ = false;
+  }
+
+  bool ringing_ = false;
+  bool attached_ = false;
 };
 
 enum class Page : uint8_t { Home, Gas, Steam, Temperature, Humidity, Pir, Rfid, Ip };
@@ -440,8 +553,6 @@ class WindowControl {
 class Menu {
  public:
   int begin(bool busReady) {
-    left_.begin();
-    right_.begin();
     const int status = busReady ? lcd_.begin(columns, 2) : -1;
     ready_ = status == 0;
     if (ready_) {
@@ -452,16 +563,14 @@ class Menu {
     return status;
   }
 
-  void update(uint32_t now) {
-    const bool left = left_.pressed(now);
-    const bool right = right_.pressed(now);
-    if (left || right) {
+  void update(uint32_t now, Navigation navigation) {
+    if (navigation != Navigation::None) {
       const Page previous = page_;
       // Menustruktur wraps between Startbildschirm and the last menu page
       // in both directions {4C095905-094B-4729-B046-B917ADE49D4F},
       // {7922C4FD-FF8B-4e72-BD46-3C0FCEA85CC3}.
       constexpr int pageCount = static_cast<int>(Page::Ip) + 1;
-      const int step = left ? -1 : 1;
+      const int step = navigation == Navigation::Left ? -1 : 1;
       const int next = static_cast<int>(previous) + step;
       page_ = static_cast<Page>((next + pageCount) % pageCount);
       pageChangedAt_ = now;
@@ -535,8 +644,6 @@ class Menu {
   }
 
   SensorReadings& sensors_;
-  Button left_{leftPin};
-  Button right_{rightPin};
   hd44780_I2Cexp lcd_{lcdAddress};
   DisplayRows previous_;
   Page page_ = Page::Home;
@@ -545,6 +652,8 @@ class Menu {
 };
 
 LedChase ledChase;
+ButtonModule buttons;
+Doorbell doorbell;
 SensorReadings sensors;
 Menu menu(sensors);
 WindowControl window;
@@ -554,6 +663,8 @@ WebDashboard dashboard;
 void setup() {
   Serial.begin(115200);
   ledChase.begin();
+  buttons.begin();
+  doorbell.begin();
   const bool busReady = Wire.begin(sdaPin, sclPin, busHz);
   Wire.setTimeOut(30);
   const uint8_t rfidVersion = sensors.begin(busReady);
@@ -574,13 +685,14 @@ void setup() {
 
 void loop() {
   const uint32_t now = millis();
-  ledChase.update(now);
+  const Navigation navigation = buttons.update(now);
+  ledChase.update(now, doorbell.update(buttons.bothHeld()));
   window.update(now);
   Uid uid;
   if (sensors.pollRfid(now, uid)) {
     window.onTag(uid, millis());
   }
-  menu.update(now);
+  menu.update(now, navigation);
   if (dashboard.sampleDue(now)) {
     dashboard.record(sensors.snapshot(now));
   }
