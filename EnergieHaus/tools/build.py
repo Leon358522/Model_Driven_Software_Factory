@@ -18,7 +18,8 @@ def wlan_settings():
         note, = db.execute("SELECT Note FROM t_object WHERE Name = 'WLAN'").fetchone()
     note = html.unescape(note or "").replace("\\r\\n", "\n")
     settings = dict(line.split(":", 1) for line in note.splitlines() if ":" in line)
-    return settings["Netz"].strip(), settings["PW"].strip()
+    # A WLAN note without a "PW" line models an open network: an empty passphrase joins without authentication.
+    return settings["Netz"].strip(), settings.get("PW", "").strip()
 
 
 def main():
